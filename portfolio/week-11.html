@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3267b06d3e331ecc483c746c0c4f4d40.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -327,35 +356,182 @@ ul.task-list li input[type="checkbox"] {
 <li>Position–interest analysis, common ground, dan options.</li>
 <li>Negotiation evidence, agreement/dissent, dan relationship review.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-11.html">Buka contoh fiktif Minggu 11</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> Sabtu, 21 November 2026, pukul 16.00–17.25 WIB. Rapat evaluasi <em>pilot</em> 5 hari dan negosiasi perluasan sistem lintas divisi melalui Discord Voice Channel (berbagi papan catatan bersama di Notion) — tepat pada jadwal <em>review</em> yang disepakati di Minggu 10.</p>
+<p><strong>Persons dan relationship:</strong> Saya (<strong>Obert</strong>, Kadiv Project STEI-K 25 sekaligus fasilitator dan inisiator <em>pilot</em>) menghadapi lima pemangku kepentingan kepanitiaan angkatan STEI-K 25 dengan kekuasaan, prioritas, dan <em>TAIDA state</em> berbeda: 1. <strong>Dani</strong> (Ketua Panitia) — otoritas tertinggi kepanitiaan, ingin memastikan seluruh alur proker berjalan seragam dan terukur sebelum evaluasi tengah kepengurusan. 2. <strong>Sita</strong> (Sekretaris Utama) — pemegang otoritas administrasi, arsip notulensi, dan privasi dokumen panitia. 3. <strong>Rian</strong> (Kadiv Lapangan &amp; Logistik) — mitra <em>pilot</em> 5 hari sebelumnya (bersama Divisi Acara &amp; Project), praktis, mengutamakan kecepatan eksekusi di lapangan tanpa beban tambahan <em>gadget</em>. 4. <strong>Nadia</strong> (Kadiv Desain &amp; Publikasi / Medkom) — belum terlibat dalam <em>pilot</em> sebelumnya, timnya sedang mengejar <em>deadline</em> aset visual dan sistem kerjanya berbasis <em>asset board</em> terpisah. 5. <strong>Bima</strong> (Perwakilan staf baru angkatan 25 di Divisi Project &amp; peserta uji coba <em>pilot</em>) — pemangku kepentingan dengan kekuasaan struktural paling rendah di ruang rapat.</p>
+<p><strong>Objective dan initial state:</strong> Hasil <em>pilot</em> 5 hari di Divisi Project &amp; Acara menunjukkan penurunan pertanyaan berulang sebesar 65% (dari 23 menjadi 8 pertanyaan). Di awal rapat, muncul ketegangan antara dorongan Dani untuk langsung mewajibkan sistem Notion + WA Bot secara seragam ke seluruh 6 divisi dengan target kepatuhan 100%, melawan keberatan tersembunyi divisi lain dan kecanggungan staf baru. Objective saya: memfasilitasi pergeseran dari perdebatan <em>position</em> menuju penggalian <em>interest</em>, memecah <em>false consensus</em> akibat ketimpangan kuasa (<em>power imbalance</em>), menghasilkan <em>option space</em> beserta <em>trade-off</em> transparan, dan mencapai kesepakatan <em>feasible</em> dengan pencatatan <em>specific dissent</em>.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<p>Seluruh catatan peta pemangku kepentingan sebelum/sesudah, papan opsi &amp; <em>trade-off</em>, transkrip poin krusial rapat 21 November, notulen kesepakatan + <em>dissent</em>, serta log DM <em>repair</em> pasca-rapat dengan Bima dan catatan <em>feedback</em> Sita didokumentasikan langsung di bawah ini. Kontribusi saya: menyusun <em>stakeholder map</em> lintas divisi, menginterupsi dominasi pengurus inti untuk memanggil suara yang diam, merumuskan <em>common ground</em> yang dapat diuji, memfasilitasi opsi modular dua jalur, dan mendokumentasikan <em>dissent</em> secara utuh.</p>
+<section id="stakeholder-person-map-dan-multi-state-taida" class="level3">
+<h3 class="anchored" data-anchor-id="stakeholder-person-map-dan-multi-state-taida">1. Stakeholder Person Map dan Multi-State TAIDA</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Person &amp; Character</th>
+<th>Position Awal</th>
+<th>Underlying Interest &amp; Constraint</th>
+<th>Authority</th>
+<th>TAIDA State Saat Masuk Rapat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Dani</strong> (Ketua Panitia) — berorientasi kontrol menyeluruh</td>
+<td>“Wajibkan dasbor Notion &amp; bot WA ke seluruh 6 divisi mulai Senin depan dengan target 100% update!”</td>
+<td>Ingin seluruh progres proker terpantau rapi sebelum rapat evaluasi besar; <em>constraint</em> waktu persiapan acara makin mepet</td>
+<td>Final <em>sign-off</em> kebijakan alur kerja panitia</td>
+<td><strong>Action terburu-buru</strong> (ingin langsung <em>scale</em> penuh tanpa melihat <em>constraint</em> divisi lain)</td>
+</tr>
+<tr class="even">
+<td><strong>Sita</strong> (Sekretaris Utama) — penjaga ketertiban arsip &amp; beban admin</td>
+<td>“Semua jadwal dan tugas divisi harus masuk lewat 1 pintu database notulensi rapat pleno, jangan tiap divisi bikin tabel sendiri.”</td>
+<td>Mencegah data jadwal terpecah dan menjaga privasi dokumen; <em>constraint</em> hanya dibantu 1 wakil sekretaris</td>
+<td>Menyetujui SOP administrasi &amp; izin akses dokumen</td>
+<td><strong>Interest</strong> (setuju manfaat sistem, skeptis bila desentralisasi menambah kerja admin)</td>
+</tr>
+<tr class="odd">
+<td><strong>Rian</strong> (Kadiv Lapangan) — pragmatis operasional lapangan</td>
+<td>“Jangan sampai anak lapangan wajib buka Notion pas lagi <em>loading</em> barang! Di lapangan kita cuma butuh ringkasan WA pagi.”</td>
+<td>Mempertahankan kelincahan koordinasi fisik di lapangan tanpa terhambat urusan input aplikasi</td>
+<td>Penentu alur kerja teknis Divisi Lapangan</td>
+<td><strong>Desire / Protektif</strong> terhadap <em>must-keep condition</em> operasional ringan</td>
+</tr>
+<tr class="even">
+<td><strong>Nadia</strong> (Kadiv Medkom/Desain) — protektif terhadap kapasitas kreatif tim</td>
+<td><em>(Awalnya diam)</em> lalu: “Tim Desain nggak sempat mindahin daftar revisi poster ke Notion lagi — kerjaan kita udah numpuk di Trello/Figma.”</td>
+<td>Menjaga jam kerja 3 desainer inti agar fokus ke produksi konten; <em>constraint</em> kekurangan anggota teknis</td>
+<td>Penentu alur produksi visual Divisi Medkom</td>
+<td><strong>Target / Unaware-Resistant</strong> (belum melihat kecocokan solusi dengan alur kerja desain)</td>
+</tr>
+<tr class="odd">
+<td><strong>Bima</strong> (Staf baru angkatan 25) — peserta <em>pilot</em>, <em>power</em> paling rendah</td>
+<td><em>(Diam ~20 menit awal karena segan)</em> lalu: “Yang ngebantu kemarin itu ringkasan WA jam 8 pagi, tapi jangan dijadiin penilaian keaktifan kalau telat klik centang.”</td>
+<td>Rasa aman bertanya hal teknis tanpa dihakimi senior &amp; fleksibilitas jadwal praktikum/kuliah</td>
+<td>Dapat memilih aktif berkomunikasi atau pasif</td>
+<td><strong>Desire bersyarat</strong> (butuh jaminan ruang aman tanpa beban evaluasi kaku)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="common-ground-spesifik-dirumuskan-untuk-menilai-opsi" class="level3">
+<h3 class="anchored" data-anchor-id="common-ground-spesifik-dirumuskan-untuk-menilai-opsi">2. Common Ground Spesifik (Dirumuskan untuk Menilai Opsi)</h3>
+<blockquote class="blockquote">
+<p><em>“Semua pihak membutuhkan satu saluran informasi jadwal dan deadline yang jelas agar panitia tidak ketinggalan tugas, tanpa menambah beban input manual bagi divisi lapangan maupun desain, serta tanpa menciptakan tekanan penilaian administratif bagi staf baru di tengah jadwal kuliah.”</em></p>
+</blockquote>
+</section>
+<section id="cuplikan-negosiasi-menguji-silence-dan-menangani-power-imbalance" class="level3">
+<h3 class="anchored" data-anchor-id="cuplikan-negosiasi-menguji-silence-dan-menangani-power-imbalance">3. Cuplikan Negosiasi — Menguji Silence dan Menangani Power Imbalance</h3>
+<p>Pada menit ke-22, Dani mendorong agar “semua divisi langsung wajib jalan Senin depan”, dan Sita mengangguk setuju soal integrasi satu pintu notulensi. Sementara itu, Nadia membisu dan Bima sempat menyalakan ikon mikrofon Discord lalu mematikannya kembali saat Dani berbicara (<em>power imbalance</em>). Saya memutuskan menahan ketukan palu kesepakatan untuk menguji keheningan (<span class="math inline">\(silence \neq consent\)</span>):</p>
+<blockquote class="blockquote">
+<p><strong>Obert:</strong> “Tunggu sebentar semuanya sebelum kita ketok kewajiban ke semua divisi. Dari tadi yang paling banyak bersuara baru Dani, Sita, sama Rian. Gua lihat ada dua pihak yang masih diam: Nadia dari Medkom yang belum ikut <em>pilot</em> kemarin, dan Bima sebagai perwakilan staf baru di ruangan ini — tadi gua lihat mic lu sempat nyala sebentar pas Dani ngomong. Biar nggak jadi kesepakatan semu, gua minta dua suara ini dulu: <strong>Bima</strong>, kalau sistem ini diwajibin ke semua divisi dengan target kepatuhan 100%, efek nyatanya ke staf baru gimana? Lalu <strong>Nadia</strong>, dengan kondisi tim desain sekarang, mindahin data ke Notion realistis nggak?”</p>
+<p><strong>Bima:</strong> <em>(agak ragu di awal)</em> “Maaf kak baru ngomong… Jujur kemarin gua kebantu banget sama ringkasan bot WA jam 8 pagi karena gak usah scroll grup panjang. Tapi kalau langsung diwajibin 100% terus dijadiin indikator evaluasi staf, gua sama temen-temen pasti ngerasa kayak diawasin terus — padahal jadwal praktikum kita sering tabrakan.”</p>
+<p><strong>Nadia:</strong> “Nah, dari sisi Medkom juga jujur nggak realistis kalau anak desain harus ngisi tabel Notion lagi. Kita udah pakai <em>board</em> Figma/Trello buat <em>tracking</em> revisi desain. Kalau disuruh <em>double input</em>, malah makan waktu ngedit.”</p>
+<p><strong>Obert:</strong> “Oke, sekarang kepentingan aslinya keluar semua: Dani butuh visibilitas progres lintas divisi sebelum evaluasi; Sita butuh satu pintu arsip tanpa kejar-kejaran input; Rian butuh info ringkas berbasis WA di lapangan; Nadia nggak sanggup <em>double input</em> karena beban desain; dan Bima butuh ruang aman tanpa tekanan penilaian kaku. Dengan lima syarat ini, opsi ‘wajib seragam satu format untuk 6 divisi’ jelas bakal macet di lapangan.”</p>
+</blockquote>
+</section>
+<section id="option-space-dan-trade-off-table-ditampilkan-di-layar-notion-bersama" class="level3">
+<h3 class="anchored" data-anchor-id="option-space-dan-trade-off-table-ditampilkan-di-layar-notion-bersama">4. Option Space dan Trade-Off Table (Ditampilkan di Layar Notion Bersama)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Opsi</th>
+<th>Pemenuhan Interest Dani (Visibilitas)</th>
+<th>Beban Admin Sita (Sekretaris)</th>
+<th>Beban Kerja Nadia &amp; Rian</th>
+<th>Rasa Aman Staf Baru (Bima)</th>
+<th>Keputusan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Opsi A:</strong> Wajib seragam 6 divisi + target kepatuhan 100%</td>
+<td>Tinggi</td>
+<td>Rendah</td>
+<td>Sangat berat (<em>double input</em> &amp; kaku)</td>
+<td>Rendah (terasa seperti pengawasan)</td>
+<td>Ditolak</td>
+</tr>
+<tr class="even">
+<td><strong>Opsi B:</strong> Sistem Modular 2 Jalur (Notion/Bot untuk Operasional + <em>Link Mirror</em> Board Desain) tanpa skor kepatuhan</td>
+<td>Tinggi (seluruh status tertaut di 1 halaman induk)</td>
+<td>Rendah (otomatis ditarik dari notulensi pleno)</td>
+<td>Ringan (Medkom tetap di Figma/Trello; Lapangan cukup baca WA pagi)</td>
+<td>Tinggi (fokus ke bantuan informasi, bukan penilaian staf)</td>
+<td><strong>Dipilih (<em>Sufficient Agreement</em>)</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Opsi C:</strong> Tetap seperti lama (hanya grup WA masing-masing divisi)</td>
+<td>Rendah</td>
+<td>Tinggi (harus menjawab pertanyaan berulang)</td>
+<td>Ringan di awal, kacau menjelang hari H</td>
+<td>Sedang</td>
+<td>Ditolak</td>
+</tr>
+<tr class="even">
+<td><strong>Opsi D:</strong> Tunda penuh sampai kepengurusan berikutnya</td>
+<td>Nol</td>
+<td>Tinggi</td>
+<td>Nol sekarang</td>
+<td>Kehilangan momentum perbaikan</td>
+<td>Ditolak</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="final-sufficient-agreement-dan-specific-dissent-21-nov-5-des-2026" class="level3">
+<h3 class="anchored" data-anchor-id="final-sufficient-agreement-dan-specific-dissent-21-nov-5-des-2026">5. Final Sufficient Agreement dan Specific Dissent (21 Nov – 5 Des 2026)</h3>
+<ul>
+<li><strong>Disepakati (<em>Sufficient Agreement</em>):</strong> Menerapkan <strong>Opsi B</strong> selama 2 minggu ke depan:
+<ol type="1">
+<li><strong>Sita</strong> menyediakan 1 halaman induk <em>Master Schedule</em> yang otomatis menarik hasil notulensi rapat pleno mingguan.</li>
+<li><strong>Divisi Project, Acara, dan Lapangan (Rian)</strong> menggunakan <em>auto-broadcast</em> WA pagi jam 08.00 WIB sebagai rujukan harian tanpa kewajiban input harian bagi staf.</li>
+<li><strong>Divisi Medkom (Nadia)</strong> tidak perlu membuat tabel Notion baru; cukup menautkan <em>link</em> status <em>board</em> desain ke halaman induk sekali seminggu.</li>
+<li><strong>Aturan Perlindungan Staf (Bima):</strong> Sistem ini murni alat bantu koordinasi, <strong>bukan</strong> instrumen penilaian keaktifan/rapor staf.</li>
+<li><strong>Evaluasi Bersama:</strong> Dilaksanakan pada <strong>Jumat, 4 Desember 2026</strong>.</li>
+</ol></li>
+<li><strong>Specific Dissent yang Tetap Dicatat:</strong>
+<ol type="1">
+<li><strong>Dani</strong> tetap mencatat ketidaksetujuannya bahwa tanpa kewajiban pembaruan mandiri dari tiap divisi dua kali seminggu, data status bisa tertinggal 2–3 hari di antara jadwal rapat pleno — disepakati solusinya bahwa setiap perubahan jadwal mendadak wajib diumumkan via <em>tag</em> khusus di grup koordinator.</li>
+<li><strong>Nadia</strong> mencatat syarat darurat bahwa apabila revisi poster sponsor menumpuk di minggu terakhir sebelum acara, pembaruan <em>link</em> status Medkom dapat didelegasikan kepada Sita berdasarkan ringkasan rapat pleno.</li>
+</ol></li>
+</ul>
+</section>
+<section id="relationship-review-repair-pasca-rapat" class="level3">
+<h3 class="anchored" data-anchor-id="relationship-review-repair-pasca-rapat">6. Relationship Review &amp; Repair Pasca-Rapat</h3>
+<ul>
+<li><strong>Repair kepada Bima (via DM WhatsApp pukul 17.40 WIB):</strong> <em>“Bim, makasih banget tadi udah berani ngomong jujur di depan Ketua dan para Kadiv. Maaf tadi di menit awal gua kurang cepat motong buat kasih lu giliran waktu mic lu sempat nyala.”</em> Bima membalas: <em>“Aman kak, awalnya emang segan banget takut nyela Kak Dani, tapi pas lo lempar pertanyaan terus poin ‘bukan rapor penilaian staf’ beneran masuk kesepakatan, gua ngerasa suara anak baru diitung banget.”</em></li>
+<li><strong>Cek hubungan dengan Dani (via chat pukul 17.55 WIB):</strong> Saya mengonfirmasi ulang apakah Dani puas bahwa keberatannya soal keterlambatan pembaruan antar-pleno tetap tercatat di notulen; Dani menjawab: <em>“Oke Bert, gua ngerti posisi Nadia sama anak baru. Selama perubahan mendadak tetap wajib di-tag di grup koordinator dan keberatan gua tercatat, gua dukung penuh jalanin Opsi B.”</em></li>
+</ul>
+</section>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -364,88 +540,92 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Person &amp; character</strong></td>
+<td>Lima pemangku kepentingan dipetakan dengan <em>TAIDA state</em> yang berbeda-beda (Dani di <em>Action</em> terburu-buru, Sita di <em>Interest</em>, Rian di <em>Desire</em> protektif, Nadia di <em>Target</em> resisten, Bima di <em>Desire</em> bersyarat), mencegah kesalahan fatal memakai satu argumen tunggal untuk semua pihak.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Objective &amp; state</strong></td>
+<td>Memisahkan <em>position</em> (“harus wajib 100%!” / “nggak sempat input lagi!”) dari <em>underlying interest</em> (visibilitas menyeluruh, efisiensi admin, fokus desain, rasa aman staf baru). Menguji keheningan Nadia dan Bima berhasil mencegah <em>false consensus</em> di menit ke-22.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Repertoire &amp; language</strong></td>
+<td>Menggunakan teknik fasilitasi: menghentikan keputusan prematur, memanggil secara spesifik suara berkuasa rendah (<em>turn-giving</em>), <em>fair paraphrasing</em> lima kepentingan secara sejajar, serta menyajikan matriks <em>trade-off</em> visual dalam ringkasan padat di bawah 30 detik sebelum melempar giliran bicara.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Response &amp; adaptation</strong></td>
+<td>Penolakan Nadia akibat beban desain dan kekhawatiran Bima soal pengawasan mengubah desain sistem dari “wajib seragam satu format” menjadi “arsitektur modular 2 jalur” (<em>WA Broadcast</em> untuk operasional + <em>Link Mirror</em> untuk desain) tanpa indikator penilaian staf.</td>
 </tr>
 <tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Agreement/action</strong></td>
+<td>Menghasilkan <em>sufficient agreement</em> operasional lengkap dengan pembagian <em>owner</em> per divisi, jadwal evaluasi 4 Desember, sekaligus mendokumentasikan dua <em>specific dissent</em> (Dani &amp; Nadia) alih-alih menghapusnya demi konsensus palsu.</td>
 </tr>
 <tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Relationship outcome</strong></td>
+<td>Seluruh pihak keluar dari rapat tanpa rasa dikalahkan: Nadia merasa kapasitas tim desainnya dihormati, Dani tetap mendapatkan visibilitas lintas divisi, dan <em>repair</em> via DM dengan Bima memulihkan rasa aman suara minoritas.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Alat dan peran:</strong> Claude 3.5 Sonnet digunakan <strong>sebelum</strong> rapat (20 November malam) sebagai simulator latihan untuk menguji kemungkinan benturan <em>position</em> antar-divisi.</li>
+<li><strong>Instruksi penting:</strong> <em>“Saya akan memfasilitasi rapat evaluasi dengan Ketua Panitia yang ingin mewajibkan dasbor ke seluruh divisi, Kadiv Desain yang sibuk mengejar deadline poster, dan 1 staf baru yang cenderung diam. Bantu buatkan daftar 4 opsi kompromi dan format tabel trade-off kosong untuk saya uji di rapat.”</em></li>
+<li><strong>Output yang digunakan, diubah, dan ditolak:</strong> Kerangka tabel perbandingan opsi berdasarkan 5 kolom kepentingan dipakai di Notion saat rapat, namun isi konkret <strong>Opsi B</strong> (jalur <em>Link Mirror</em> untuk Desain + penghapusan skor kepatuhan staf) serta dua <em>specific dissent</em> lahir murni dari dialog aktual Bima, Nadia, dan Dani di Discord. Saya <strong>menolak</strong> usulan AI untuk memakai sistem <em>voting</em> anonim langsung di menit ke-20 karena <em>voting</em> sebelum menggali <em>constraint</em> Desain akan memojokkan Nadia dan membungkam Bima.</li>
+<li><strong>Pemeriksaan accuracy, privacy, dan authority:</strong> Tidak ada nama asli lengkap atau data sensitif pengurus yang dikirimkan ke AI; seluruh kesepakatan dan catatan <em>dissent</em> dikonfirmasi langsung oleh kelima manusia di akhir sesi Discord sebelum notulen ditutup.</li>
+<li><strong>Yang tetap dipelajari sebagai manusia:</strong> Kepekaan membaca sinyal visual kecil di Discord (indikator mic Bima menyala sebentar lalu mati saat Dani berbicara), keberanian menahan dorongan Ketua Panitia agar tidak terjadi <em>false consensus</em>, dan empati melakukan <em>repair</em> pribadi setelah rapat.</li>
 </ul>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> Sita mengirim komentar via chat setelah rapat (17.35 WIB): <em>“Keren tadi lo berani nahan Dani pas hampir ketok palu, apalagi pas nanya Bima sama Nadia. Ringkasan lo soal argumen lima pihak juga padat dan langsung ngoper giliran tanpa bertele-tele.”</em></p>
+<p><strong>Adaptation/replay:</strong> Saya membakukan aturan pribadi sebagai fasilitator: <em>ringkasan fasilitator maksimal 25 detik (maksimum 3 kalimat) sebelum wajib melempar giliran bicara ke pihak yang paling diam</em>, dan menerapkannya kembali pada forum komunitas warga di Minggu 12.</p>
+<p><strong>Next practice:</strong> Menerapkan fasilitasi multi-pihak pada skala <strong>komunitas warga dengan sejarah interaksi dan ketimpangan akses yang lebih kompleks</strong> (Minggu 12) dengan <em>round-robin</em> terstruktur sejak awal sesi.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
+<th>Skor 1–4</th>
 <th>Evidence singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td>4</td>
+<td>Lima pemangku kepentingan dipetakan lintas <em>character</em>, <em>authority</em>, <em>constraint</em>, dan <em>TAIDA state</em>; secara aktif melindungi suara Bima (<em>power</em> rendah).</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td>4</td>
+<td>Memecah <em>false consensus</em> di menit ke-22 dengan menguji diamnya Bima &amp; Nadia; memisahkan <em>position</em> dari <em>interest</em> serta membangun <em>common ground</em> teruji.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td>4</td>
+<td><em>Fair paraphrase</em> padat (&lt;30 detik), matriks <em>trade-off</em> 4 opsi, dan batas penggunaan AI terstruktur berjalan presisi sesuai konfirmasi <em>feedback</em> Sita.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td>4</td>
+<td>Keterbatasan tim desain Nadia dan kekhawatiran Bima langsung menggeser arsitektur sistem menjadi modular 2 jalur non-evaluatif.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td>4</td>
+<td><em>Sufficient agreement</em> + 2 <em>specific dissent</em> tercatat utuh, jadwal evaluasi 4 Des jelas, dan <em>repair</em> personal via DM ke Bima menjaga kepercayaan jangka panjang.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total: 20 / 20 — Sangat Kompeten.</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
