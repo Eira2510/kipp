@@ -1,10 +1,10 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20 / 20"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "Pemilihan peran AI, person-centered prompt, human revision, dan risk review."
 categories: [AI, Ethics]
 ---
 
@@ -18,8 +18,122 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** Rabu, 2 Desember – Kamis, 3 Desember 2026 (penyusunan desain peran AI, eksperimen *prompt* & revisi FAQ lintas divisi via dokumen bersama, *review* administratif oleh Sita & Nadia, serta respons DM personal via WhatsApp). Kegiatan berlangsung setelah respons publik Minggu 13 menghasilkan 14 masukan/pertanyaan baru dan memunculkan satu kasus DM personal sensitif.
+
+**Persons, characters, dan relationship:**
+1. **Saya (Obert)** — Kadiv Project & inisiator panduan masa transisi, perancang dan penanggung jawab komunikasi, bukan pemegang otoritas pengesahan kebijakan final kepanitiaan.
+2. **Sita** (Sekretaris Utama) dan **Rian / Nadia** (Kadiv Lapangan & Kadiv Medkom) — *reviewer* berwenang atas akurasi jadwal divisi dan izin penayangan di kanal informasi utama panitia.
+3. **Staf baru lintas divisi** — menanyakan hal teknis dan non-teknis (dari penggunaan Figma/Drive di Medkom hingga jadwal *briefing* lapangan) setelah melihat *posting* Minggu 13.
+4. **Staf berinisial M** (staf baru angkatan 25 di Divisi Project) — mengirim DM pribadi pada 2 Desember malam dengan isi curhat emosional bahwa ia merasa tertinggal, kewalahan membagi waktu karena padatnya laporan praktikum dan kuis kuliah jelang UAS, serta berencana mengundurkan diri dari kepanitiaan.
+
+**Objective dan initial state:** Saya menghadapi dua tugas komunikasi dengan **tingkat relationship risk yang bertolak belakang**:
+- *Tugas A (Risiko Relasi Rendah–Sedang):* Mengelompokkan 14 masukan/komentar anonim dari Minggu 13 menjadi draf **FAQ Sistem Koordinasi Lintas Divisi** yang ringkas dan akurat untuk persiapan rapat penutupan (Minggu 15), tanpa menyelipkan janji atau otoritas palsu.
+- *Tugas B (Risiko Relasi Tinggi):* Membalas DM personal **M** yang rentan secara emosional, dengan menjaga *relationship ownership*, martabat pribadi, serta *informed choice* (tidak membujuk paksa agar bertahan demi angka *pilot*).
+
+Objective saya: memilih dan membatasi enam peran AI (*Mirror, Coach, Translator, Copilot, Mediator, Delegate*) secara proporsional pada kedua situasi, membuktikan *human-in-the-loop* yang nyata lewat perbandingan *prompt–output–revisi*, serta mengaudit tujuh risiko AI secara eksplisit.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh matriks pemisahan peran AI, *person-centered prompt*, kutipan *output* mentah AI yang bermasalah, tabel revisi manusia, koreksi faktual dari Sita dan Nadia pada 3 Desember, audit tujuh risiko, serta bukti keputusan jalur komunikasi manusiawi untuk staf M didokumentasikan lengkap di bawah ini. Kontribusi saya: memetakan batas risiko tiap tugas sebelum membuka AI, menyusun *prompt* berbatas fakta, mengidentifikasi 4 kegagalan akurasi/otoritas pada *output* AI, mengoreksi ulang bersama Sita & Nadia, dan menulis serta mengirim balasan personal ke M sepenuhnya sebagai manusia.
+
+### 1. Matriks Pemilihan dan Pembatasan Peran AI
+
+| Tugas Komunikasi | Risiko Relasi & Otoritas | Peran AI yang Dipilih | Peran AI yang Ditolak & Batas Tanggung Jawab Manusia |
+|---|---|---|---|
+| **A1.** Mengelompokkan 14 pertanyaan/komentar anonim hasil Minggu 13 | Rendah | **Copilot** (*pattern clustering*) | Tidak mengunggah nama/akun pengomentar; manusia memeriksa apakah ada nuansa keberatan yang hilang |
+| **A2.** Menerjemahkan istilah teknis tabel database ke bahasa ramah Divisi Medkom & Lapangan untuk draf FAQ | Sedang | **Translator + Copilot** | Dilarang mengarang kebijakan baru; manusia mengaudit tiap klaim terhadap kesepakatan Opsi B Minggu 11 dan meminta *approval* Sita/Nadia |
+| **B1.** Mengaudit nada draf balasan DM saya ke staf M sebelum dikirim | Tinggi (kerentanan emosional & rasa gagal akademik) | **Mirror** (*internal, before*) — hanya pada draf kata saya sendiri, tanpa isi DM mentah M | **Dilarang memakai Copilot penulis balasan atau Delegate.** AI hanya memantulkan apakah kalimat buatan saya sendiri terdengar menggurui/menekan |
+| **B2.** Memutuskan isi respons, mendengarkan M, dan menerima pilihan hiatus | Tinggi | **Tidak digunakan (Human-only)** | *Relationship ownership*, empati, dan penerimaan pilihan M sepenuhnya dipegang saya |
+| **C.** Persetujuan final & publikasi FAQ di grup utama panitia | Tinggi (*authority boundary*) | **Tidak digunakan** | *Authority* final tetap di tangan Dani (Ketua), Sita (Sekretaris), dan Kadiv terkait |
+
+### 2. Person-Centered Prompt & Output Mentah AI (Tugas A — Draf FAQ Masa Transisi)
+
+> **Prompt yang saya kirim ke Claude (2 Desember pukul 21.10 WIB):**
+> *"Saya berperan sebagai Kadiv Project mahasiswa di kepanitiaan kampus (bukan pemegang otoritas final kepanitiaan) yang menyusun FAQ 1 halaman untuk staf baru lintas divisi (Project, Lapangan, Acara, Medkom/Desain) berdasarkan 14 pertanyaan anonim berikut [daftar 14 tema teranonymisasi ditempel]. Pembaca ada yang cemas soal jadwal praktikum/UAS dan bingung apakah wajib pakai tabel Notion. Fakta yang tersedia: (1) Divisi Operasional & Project menggunakan ringkasan auto-broadcast WA pagi jam 08.00 WIB dari satu halaman jadwal induk; (2) Divisi Medkom/Desain tetap menggunakan board Figma/Google Drive yang ditautkan ke halaman induk; (3) Form feedback tidak meminta nama atau NIM; (4) Ini masih uji coba masa transisi 2 minggu, bukan SOP permanen. Aturan wajib: gunakan hanya fakta di atas; jika butuh jadwal atau kebijakan yang belum tertulis, tulis `[PERLU KONFIRMASI]`; jangan menjanjikan hasil atau mengklaim semua divisi memakai alat yang sama."*
+
+**Bagian output mentah AI yang bermasalah (terdeteksi saat human review):**
+1. AI menulis pembukaan: *"Sistem koordinasi baru kepanitiaan ini memastikan seluruh staf baru lintas divisi tidak akan lagi ketinggalan informasi tugas."* $\rightarrow$ **Hallucination / Overpromise** (fakta tidak pernah menjamin 0 keterlambatan informasi).
+2. AI menulis jawaban poin 1: *"Seluruh divisi di kepanitiaan kini resmi menerapkan dasbor Notion sebagai standar wajib sebelum proyek berjalan."* $\rightarrow$ **Authority Error** (melangkahi Dani/Nadia dan menyalahi kesepakatan modular Opsi B Minggu 11).
+3. AI menulis tombol penutup FAQ: *"Klik 'Saya Berjanji Memperbarui Status Tugas Setiap Hari' untuk menjaga nilai keaktifan Anda."* $\rightarrow$ **Manipulation** (menciptakan tekanan komitmen semu dan melanggar prinsip non-evaluatif Bima & Rian).
+4. AI menulis poin privasi: *"Seluruh data dan pesan Anda dijamin kerahasiaannya dengan sistem keamanan terenkripsi kami."* $\rightarrow$ **Vague claim** yang tidak bisa diverifikasi pada Google Form biasa.
+
+### 3. Human Revision Table & Verifikasi Otoritas Nyata (3 Desember 2026)
+
+| Output AI | Revisi Manusia (Obert) | Alasan Revisi & Prinsip yang Dijaga |
+|---|---|---|
+| *"Memastikan seluruh staf baru tidak akan lagi ketinggalan informasi tugas"* | *"Panduan masa transisi ini disusun untuk memberi satu titik rujukan jadwal yang jelas; bila masih ada yang membingungkan, silakan hubungi Kadiv masing-masing."* | **Akurasi & kejujuran uncertainty** (menghilangkan klaim garansi palsu) |
+| *"Seluruh divisi kini resmi menerapkan dasbor Notion sebagai standar wajib"* | *"Untuk Divisi Operasional & Project tersedia ringkasan jadwal pagi via WA; untuk Divisi Medkom/Desain tetap memakai board Figma/Drive masing-masing."* | **Authority boundary & konsistensi** kesepakatan multi-pihak Minggu 11 |
+| *"Klik 'Saya Berjanji Memperbarui Status Tugas Setiap Hari' untuk menjaga nilai keaktifan Anda"* | *(Dihapus total; diganti:)* *"Sistem ini murni alat bantu koordinasi tanpa skor keaktifan staf. Bila sedang padat praktikum atau UAS, komunikasikan kapasitasmu secara terbuka kepada Kadiv."* | **Anti-manipulation & menjaga informed choice** |
+| *"Dijamin kerahasiaannya dengan sistem keamanan terenkripsi kami"* | *"Form feedback anonim tidak meminta nama, NIM, maupun nomor kontak — hanya pilihan divisi (opsional)."* | **Verifiable fact** (klaim konkret yang dapat dicek pembaca) |
+
+**Verifikasi lanjutan oleh manusia berwenang (3 Desember pukul 13.15 WIB):** Ketika saya menyerahkan draf FAQ hasil revisi ke Sita dan Nadia sebelum difinalisasi untuk rapat Minggu 15, Nadia menemukan bahwa **jadwal sinkronisasi *link* board Medkom tertulis "Setiap Minggu malam"** padahal jadwal minggu depan sudah memasuki minggu tenang kuis/UAS sehingga sinkronisasi dipindah ke **Kamis sore pasca-pleno**. Sita juga menambahkan keterangan persetujuan akses dokumen. Ini menunjukkan bahwa AI tidak mengetahui dinamika jadwal lapangan sampai pemilik wewenang mengeceknya langsung.
+
+### 4. Penanganan Jalur Risiko Tinggi — DM Staf M (Mirror Only $\rightarrow$ Human-Owned)
+
+- **Yang TIDAK dilakukan:** Saya tidak menempelkan isi chat curhat M ke AI dan tidak meminta AI membuatkan balasan empatik (*"buatkan balasan yang menenangkan agar M tidak keluar dari divisi"*). Alasannya: M menceritakan kecemasan akademik pribadi dalam ruang percaya satu-satu; menyerahkan respons emosional kepada AI merusak *authenticity*, berisiko *profiling* kerentanan M, dan mengikis *human relationship ownership*.
+- **Yang dilakukan dengan AI (*Mirror* terbatas pada kata saya sendiri):** Sebelum menekan kirim, saya menulis draf balasan saya sendiri lalu bertanya ke AI tanpa konteks nama/detail masalah M: *"Baca draf balasan personal ini. Tanpa mengubah maknanya, tandai kalimat mana yang terdengar menggurui, memaksa orang bertahan, atau meremehkan kecemasannya."* AI menandai satu kalimat saya (*"Sayang banget kalau mundur sekarang padahal acara tinggal sebentar lagi, coba bertahan dulu aja"*) sebagai nada yang **mendesak dan memicu rasa bersalah**. Saya menghapus kalimat itu.
+- **Balasan manusiawi final yang saya kirim ke M (2 Des pukul 22.05 WIB):** Saya menghargai keterbukaan M, menegaskan bahwa prioritas kuliah, praktikum, dan kesehatan mentalnya jauh lebih utama daripada kepanitiaan, serta menyampaikan bahwa memilih *hiatus* sementara secara terbuka jauh lebih sehat daripada memaksakan diri lalu menghilang (*ghosting*). M membalas dengan lega (*"Makasih kak Obert nggak maksa gua stay dan nggak nganggep gua gagal, habis UAS kalau jadwal aman gua siap bantu lagi di hari H"*).
+
+### 5. Audit Tujuh Risiko & Alasan Tidak Memakai Lebih Banyak AI
+
+| Risiko AI | Bentuk Risiko pada Kasus Ini | Mitigasi Konkret yang Dijalankan |
+|---|---|---|
+| **1. Hallucination** | AI mengarang klaim *"menjamin tidak ketinggalan info"* & *"enkripsi sistem"* | Dihapus/diganti dengan fakta terverifikasi (`form tanpa nama/NIM`) |
+| **2. Profiling** | Risiko mengklasifikasikan M atau penanya pasif sebagai *"tidak berkomitmen"* | Chat M tidak diunggah ke AI; kategorisasi hanya berdasar topik pertanyaan anonim |
+| **3. Manipulation** | AI menyarankan tombol janji palsu *"komitmen harian"* & nada menekan di draf DM | Dihapus total; opsi menolak/hiatus dibuka terang |
+| **4. Loss of authenticity** | Balasan personal ke M bisa terdengar *template*/palsu bila ditulis *Copilot* | Seluruh interaksi ke M ditulis murni oleh saya; hanya audit nada draf sendiri |
+| **5. Dependency** | Ketergantungan pada *chatbot* akan membuat pengurus malas membaca kebingungan nyata staf | Menolak membuat *Chatbot* FAQ otomatis; interaksi tanya jawab tetap lewat Kadiv/Sekretaris manusia |
+| **6. Privacy leakage** | Kebocoran identitas 14 pengomentar atau curhat personal M ke model eksternal | Penghapusan nama, NIM, dan nomor kontak sebelum *prompt* disusun |
+| **7. Authority error** | AI melampaui mandat dengan menulis *"seluruh divisi resmi wajib Notion"* | Diperiksa terhadap notulen Minggu 11 dan divalidasi oleh Sita & Nadia |
+
+**Alasan tidak menggunakan peran *Delegate* (seperti FAQ Chatbot otomatis di WhatsApp):** Volume pertanyaan saat ini masih kecil (~14 masukan) sehingga sangat terjangkau ditangani langsung oleh pengurus manusia; pertanyaan staf baru sering menyimpan kecemasan akademik seperti kasus M yang butuh kepekaan empatik manusia bukan jawaban otomatis; dan AI tidak memiliki otoritas memberi pengecualian jadwal atau mengubah kesepakatan divisi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Memisahkan peran komunikator manusia (pemegang kepercayaan & otoritas) dengan peran sistem pendukung AI secara tegas. Memperlakukan pembaca FAQ dan staf M sebagai *persons* dengan beban akademik dan kerentanan nyata — bukan objek optimasi kepatuhan. |
+| **Objective & state** | Membedakan tujuan pada dua domain risiko: efisiensi & kejelasan lintas divisi pada Tugas A vs menjaga martabat, pilihan bebas, dan kepercayaan relasi pada Tugas B. Pada kasus M, keberhasilan bukan "M batal hiatus", melainkan M merasa dihargai dan menjaga pintu relasi tetap terbuka setelah UAS. |
+| **Repertoire & language** | Menerapkan *person-centered prompting* lengkap (menyebut karakter, fakta vs batas, instruksi `[PERLU KONFIRMASI]`, dan larangan mengarang), serta menggunakan 3 peran AI yang berbeda secara terukur (*Copilot*, *Translator*, *Mirror*) sambil menolak *Delegate*. |
+| **Response & adaptation** | Menemukan 4 penyimpangan serius dalam *output* AI (*overpromise*, kesalahan otoritas lintas divisi, CTA manipulatif, klaim privasi kabur) dan melakukan koreksi manual; lalu menyempurnakan draf lagi setelah Sita dan Nadia mengoreksi jadwal sinkronisasi minggu tenang UAS. Pada kasus M, audit *Mirror* membantu menghapus satu kalimat bernada mendesak sebelum terkirim. |
+| **Agreement/action** | Draf FAQ hasil revisi siap diajukan untuk pengesahan pemakaian di grup utama panitia pada pertemuan evaluasi masa transisi (Minggu 15), dan status M disepakati sebagai *hiatus sementara* di catatan Divisi Project tanpa stigma. |
+| **Relationship outcome** | Staf M mengungkapkan rasa lega dan niat kembali membantu setelah UAS — bukti *relationship ownership* tetap di tangan manusia. Sita dan Nadia mempercayai draf FAQ karena kendali faktual dan batas otoritas mereka dijaga sejak draf awal. |
+
+## Penggunaan AI
+
+Halaman ini sendiri merupakan rancangan langsung eksperimen AI Minggu 14 (rincian *prompt*, *output* mentah, tabel 4 revisi, dan batas peran *Copilot/Translator/Mirror* versus *Human-only* terdokumentasi di bagian Evidence di atas). Satu hal tambahan yang tetap dijaga: penulisan analisis refleksi di bagian ini dilakukan sendiri oleh saya berdasarkan log kejadian 2–3 Desember 2026 tanpa meminta AI menilai performa saya sendiri.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. **Sita (Sekretaris Utama, 3 Des):** *"Bagus lo udah misahin mana yang operasional mana yang Medkom tanpa ngaku-ngaku ini SOP resmi. Tinggal sesuaikan jadwal sinkronisasi Medkom ke Kamis sore karena minggu depan udah masuk minggu tenang UAS."*
+2. **Staf M (2 Des via WhatsApp):** *"Makasih kak Obert udah dengerin dan nggak maksa gua stay atau nganggep gua gagal, habis UAS kalau jadwal aman gua siap bantu lagi di hari H."*
+
+**Adaptation/replay:** Menyertakan kolom tanggal validitas jadwal dan nama penanggung jawab tiap divisi di bagian paling bawah dokumen FAQ (*"Terakhir diverifikasi oleh Sekretaris & Kadiv: [Tanggal]"*) agar tidak muncul klaim abadi seperti *output* AI sebelumnya.
+
+**Next practice:** Membawa seluruh temuan dari Minggu 5 hingga Minggu 14 (data masa transisi, FAQ hasil revisi, catatan batas otoritas Sita & Nadia, serta suara Bima/M) ke dalam **Capstone Performance (Minggu 15)** untuk menghasilkan keputusan final masa transisi yang menyeimbangkan aksi dan hubungan antar-pemangku kepentingan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---|---|
+| **Person & Character** | 4 | Memisahkan tegas peran manusia vs AI dan membedakan Tugas A (risiko rendah–sedang) dengan Tugas B (DM M berisiko relasi tinggi). |
+| **Objective & State** | 4 | Objective dijaga berbasis *informed choice* (menerima pilihan hiatus M tanpa memaksa bertahan demi metrik); *escalation* & *authority* jelas. |
+| **Repertoire, Language & AI** | 4 | *Prompt person-centered* lengkap, perbandingan *output* mentah vs 4 revisi manusia transparan, audit 7 risiko lengkap, dan alasan menolak *Delegate* kuat. |
+| **Response & Adaptation** | 4 | Menolak 4 kesalahan *output* AI, mengoreksi nada mendesak lewat *Mirror* sebelum mengirim DM ke M, dan mengintegrasikan koreksi jadwal UAS dari Sita/Nadia. |
+| **Agreement, Action & Relationship** | 4 | M merasa aman memilih hiatus dengan relasi baik dan draf FAQ hasil *review* Sita/Nadia siap disahkan di pertemuan penutupan Minggu 15. |
+
+**Total: 20 / 20 — Sangat Kompeten.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,10 +1,10 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20 / 20"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Public character, TAIDA map, public artifact, context-collapse test, dan correction."
 categories: [Public, Contribution]
 ---
 
@@ -18,8 +18,116 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** Senin, 30 November 2026 (penyusunan draf, *context-collapse check*, persetujuan izin penayangan bersama Dani dan Sita, serta publikasi pukul 19.00 WIB) hingga Selasa, 1 Desember 2026 (pemantauan respons publik dan koreksi terbuka pukul 14.20 WIB). Medium publik: *post carousel* 4 panel dan *caption* di kanal komunitas Instagram/feed mahasiswa STEI-K 25 / lingkungan ITB (dengan penanda peran kontributor individu, bukan pengumuman resmi kebijakan final kepanitiaan).
+
+**Persons dan relationship:** Saya hadir di ruang publik dengan *character* **Creator & Student Contributor** (Kadiv Project angkatan 25 yang membagikan pelajaran dari uji coba awal) — bukan juru bicara resmi Ketua Panitia atau pemilik otoritas kebijakan final organisasi. Target publik dipetakan ke dalam tiga tingkat pengakuan agar tetap memperlakukan publik sebagai *persons*, bukan massa anonim:
+1. **General public:** mahasiswa lintas jurusan/angkatan dan pengikut *feed* kampus yang tidak mengikuti rapat internal kepanitiaan.
+2. **Characters:** (a) staf baru kepanitiaan/tim proyek kampus yang pasif karena takut salah atau terintimidasi pengawasan; (b) koordinator proyek atau pengurus himpunan/unit lain yang mencari cara *onboarding* staf yang ringan; (c) mahasiswa tingkat atas/alumni yang mengamati budaya kerja angkatan.
+3. **Individual persons:** pembaca spesifik yang merespons lewat komentar atau DM, termasuk satu staf Divisi Medkom/Desain yang menemukan celah keterangan teknis pada *copy* saya.
+
+**Objective dan initial state:** Objective saya bukanlah mengejar *views* atau mengklaim sistem koordinasi baru sudah berhasil mutlak, melainkan membagikan *core meaning* temuan lapangan Minggu 5–11 secara jujur (*"kepasifan staf baru di proyek kampus sering kali bukan karena malas, melainkan belum adanya alur informasi satu pintu dan ruang aman tanpa tekanan penilaian kaku"*), menjaga batas klaim uji coba skala kecil, dan mengarahkan pembaca yang tertarik ke satu *primary action* yang jelas. State awal publik yang jarang mengikuti internal kepanitiaan: sebagian besar pengurus menganggap staf baru pasif karena "kurang inisiatif" atau "malas baca grup", bukan karena desain sistem koordinasi yang terpecah.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh perencanaan karakter publik, peta TAIDA, teks lengkap 4 panel *carousel* + *caption* sumber *evidence*, hasil *screenshot/context-collapse test*, log respons dan koreksi per 1 Desember, serta catatan observer Fajar didokumentasikan langsung di bawah ini. Kontribusi saya: menulis seluruh naskah *carousel* dan *caption*, menjalankan uji distorsi & *screenshot* sebelum publikasi, meminta izin redaksi dari Dani (Ketua) dan Sita (Sekretaris) agar tidak melampaui otoritas kepanitiaan, serta merespons komentar dan menerbitkan revisi *caption* pada 1 Desember.
+
+### 1. Public Character, Objective, dan TAIDA Map
+
+- **Public character:** *Student contributor* & koordinator proyek angkatan (menjelaskan pengalaman uji coba nyata lengkap dengan ketidakpastian dan batas sampel, tanpa nada menggurui atau mengklaim otoritas kelembagaan).
+- **Primary objective:** *Understanding & Informed Contribution* — pembaca memahami penyebab wajar kepasifan staf baru di kepanitiaan dan punya titik awal mencoba panduan ringkasan atau memberi masukan anonim.
+
+| Tahap TAIDA | Makna untuk Target Publik | Elemen Artefak yang Melayani Tahap Ini |
+|---|---|---|
+| **Target** | Staf baru yang diam/sungkan di tim proyek & koordinator kepanitiaan mahasiswa | Bahasa bebas jargon berat di Panel 1; konteks lintas kepanitiaan/unit kampus |
+| **Attention** | Pengakuan: *"Wah, kejadian ketinggalan info gara-gara 5 grup WA beda itu kejadian di tim gua banget"* | *Hook* pertanyaan pengalaman nyata di Panel 1 tanpa menyalahkan anggota |
+| **Interest** | Rasa ingin tahu pada mekanisme ringkasan satu pintu tanpa menambah beban input | Ringkasan data survei kecil & 2 komponen solusi + batasnya di Panel 2–3 |
+| **Desire** | Membayangkan bisa mulai berkontribusi kecil tanpa rasa takut diawasi/dihakimi | Penjelasan opsi alur ringan (tanpa skor keaktifan kaku) |
+| **Primary Action** | Membaca ringkasan panduan 1 halaman atau mengirim pertanyaan/feedback anonim | CTA tunggal di Panel 4: buka ringkasan panduan di bio & isi form feedback singkat |
+
+### 2. Public Artifact (Naskah Carousel 4 Panel + Caption Sumber Evidence)
+
+> **Panel 1 (Attention):**
+> *"Baru masuk kepanitiaan atau tim proyek kampus, tapi malah diam dan takut salah langkah gara-gara info tugas tersebar di 5 grup berbeda?"*
+>
+> **Panel 2 (Evidence & Batasnya):**
+> *"Dalam pengecekan awal di kepanitiaan kami (survei ke 20 panitia; 14 orang mengalami total 23 kejadian ketinggalan info dalam 2 minggu), kendalanya bukan staf malas baca — melainkan belum ada satu rujukan jadwal yang jelas dan ruang aman untuk bertanya. Pada uji coba mini 5 hari di 2 divisi, pertanyaan berulang di grup turun 65%."*
+>
+> **Panel 3 (Core Meaning & Batas Uji Coba):**
+> *"Kuncinya bukan sistem rumit atau pengawasan ketat, melainkan 2 hal sederhana: Satu Papan Jadwal Rujukan + Ringkasan Pagi Tanpa Skor Penilaian Staf. Catatan batas: ini masih uji coba skala kecil selama masa transisi 2 minggu, bukan standar permanen seluruh divisi."*
+>
+> **Panel 4 (Primary Action & Transparansi Peran):**
+> *"Disusun oleh kontributor proyek mahasiswa (bukan pengumuman kebijakan final kepanitiaan). Cek contoh templat papan jadwal 1 halaman melalui tautan ringkasan, lalu beri tahu kami bagian mana yang masih membingungkan lewat form feedback tanpa nama."*
+>
+> **Caption publik (diterbitkan 30 Nov pukul 19.00 WIB):**
+> *"Catatan kecil dari uji coba perbaikan alur koordinasi di proyek angkatan (Oktober–November 2026). Sumber data berasal dari wawancara discovery antar-divisi (Minggu 5), survei anonim 20 panitia (Minggu 6), dan log uji coba 5 hari di 2 divisi operasional (Minggu 10). Tidak ada data pribadi atau identitas peserta yang dipublikasikan. Hasil awal ini terlalu kecil untuk disimpulkan sebagai solusi universal semua organisasi, namun cukup memberi pelajaran bahwa kejelasan alur dan ruang aman lebih menolong daripada menuntut keaktifan."*
+
+### 3. Context-Collapse Test, Screenshot Test, dan Reputation Check (Sebelum Publish)
+
+- **Screenshot test Panel 2 & 3:** Pada draf awal, saya menulis di Panel 2: *"Sistem koordinasi kepanitiaan lama gagal membuat staf baru aktif karena info dilempar sembarangan tanpa panduan."* Ketika Fajar (observer) dan saya menguji kalimat itu terpisah dari keseluruhan *carousel* (jika di-*screenshot* orang luar atau senior himpunan), kalimat itu terdengar menyalahkan panitia/senior angkatan sebelumnya secara tidak adil dan memicu kesan konflik internal. Saya **menghapus** kalimat tersebut dan menggantinya dengan deskripsi faktual (*"dalam pengecekan awal di kepanitiaan kami... belum ada satu rujukan jadwal yang jelas"*).
+- **Authority & reputation check:** Sebelum diposting di kanal komunitas, saya mengirim draf ke Dani (Ketua) dan Sita (Sekretaris). Sita mengingatkan agar label *"bukan pengumuman kebijakan final kepanitiaan"* tidak hanya ditaruh di *caption* bawah yang sering dilewati pembaca, melainkan langsung masuk ke **Panel 4** visual sehingga tidak terjadi salah paham sebagai peraturan resmi bila gambar dibagikan ulang di grup lain.
+
+### 4. Response Publik, Pertanyaan Kritis, dan Correction Log (1 Desember 2026)
+
+- **Data interaksi 24 jam pertama (30 Nov 19.00 – 1 Des 19.00 WIB):** 134 tayangan, 22 klik tautan panduan, 7 balasan/komentar, dan 5 pengisian singkat di form *feedback* anonim (saya catat secara eksplisit bahwa jumlah tayangan/klik bukan ukuran keberhasilan pemecahan masalah).
+- **Komentar kritis dari staf Divisi Medkom/Desain (1 Des pukul 11.15 WIB):**
+  > *"Kak, di caption sama panel 3 tulisannya 'dasbor Notion & database notulensi' ya? Kalau anak Desain/Medkom kan kerjanya di Figma atau Google Drive, nggak pakai tabel database teks gitu. Berarti panduan ini cuma buat divisi operasional/teknis doang?"*
+- **Evaluasi atas kesalahan penyederhanaan (*simplification gap*):** Komentar ini membuka celah nyata: ketika menyederhanakan istilah dari uji coba Divisi Project & Lapangan ke audiens publik lintas divisi, istilah teknis *"dasbor database Notion"* justru terasa eksklusif bagi non-operasional dan mengaburkan *core meaning*-nya (yakni satu papan rujukan jadwal bersama, apa pun alat kerja masing-masing divisi).
+- **Correction Log Nyata (1 Des pukul 14.20 WIB):**
+  1. Membalas komentar staf Medkom secara terbuka: *"Terima kasih koreksinya! Betul banget, panduan ini bukan cuma untuk yang pakai tabel database teks. Maksud 'papan rujukan' adalah satu titik tautan pusat — untuk divisi kreatif/desain tentu tetap memakai board Figma atau folder Google Drive masing-masing yang ditautkan ke halaman induk. Gua perbarui keterangan di caption dan templat panduan supaya jelas."*
+  2. Mengubah frasa di *caption* publik menjadi *"satu halaman rujukan induk (menautkan tabel jadwal operasional maupun board Figma/Drive divisi kreatif)"* dengan penanda transparan `[Pembaruan 1 Des 2026]`.
+
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Publik tidak diperlakukan sebagai angka *reach* semata. Membedakan tiga level (*general public*, *characters* di tiap divisi/peran, dan individu pemberi komentar), serta menjaga agar karakter *student contributor* tetap sesuai batas otoritas nyata di luar kebijakan resmi kepanitiaan. |
+| **Objective & state** | Tujuan disetel realistis ke *understanding & informed feedback*, bukan persuasi bombastis. Menggunakan kerangka *public narrative* (situasi $\rightarrow$ ketegangan $\rightarrow$ bukti dengan batas ukuran sampel $\rightarrow$ kemungkinan $\rightarrow$ satu aksi bermakna) tanpa menyembunyikan bahwa sampel baru 20 responden dan *pilot* 5 hari. |
+| **Repertoire & language** | Menerapkan *simplification* tanpa *distortion*: jargon koordinasi diringkas menjadi "satu papan jadwal rujukan" dan "ruang aman bertanya", disertai *screenshot test* yang memangkas kalimat menyalahkan kepengurusan lama, serta koreksi terbuka atas bias istilah teknis (*database Notion* vs *Figma/Drive*). |
+| **Response & adaptation** | Saat staf Divisi Medkom mempertanyakan ketergantungan pada tabel database, saya tidak membela diri (*"itu kan cuma istilah"*), melainkan langsung mengakui ketidakjelasannya secara publik, memperbarui *caption* dengan label tanggal pembaruan transparan, dan menyesuaikan templat panduan. |
+| **Agreement/action** | *Primary action* bersifat etis dan terukur (baca panduan + isi *feedback* anonim tanpa paksaan komitmen wajib), serta menghasilkan interaksi substantif (14 masukan/pertanyaan gabungan hingga 2 Desember yang menjadi bahan langsung perancangan FAQ Minggu 14). |
+| **Relationship outcome** | Reputasi keterbukaan dan akuntabilitas terjaga: Sekretaris (Sita) merasa otoritasnya dihormati lewat penempatan *disclaimer* di Panel 4, sementara staf Medkom merasa masukannya didengarkan dan langsung ditindaklanjuti dalam 3 jam. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude 3.5 Sonnet digunakan **sebelum** publikasi sebagai penguji jargon, distorsi, dan *context collapse*.
+- **Instruksi penting:** *"Periksa draf 4 panel carousel publik dan caption ini dari sudut pandang staf baru non-teknis, pengurus senior, dan pembaca di luar kepanitiaan yang hanya melihat satu panel lewat screenshot. Tandai klaim absolut, jargon teknis yang membingungkan, atau kalimat yang terdengar melebih-lebihkan bukti."*
+- **Output yang digunakan, diubah, dan ditolak:** AI menyarankan menambahkan sumber agregat secara jelas agar angka "14 dari 20" dan "turun 65%" tidak tampak seperti karangan fiktif — saran ini saya terapkan di paragraf *caption*. Namun saya **menolak** tiga saran *hook* pembuka dari AI (seperti *"90% Kepanitiaan Mahasiswa Gagal Karena Masalah Ini!"* dan *"Rahasia Menyelamatkan Organisasi dari Staf Pasif"*) karena tidak ada basis data 90%, bersifat sensasional (*clickbait*), dan merusak integritas reputasi. AI juga tidak mendeteksi bahwa istilah *"dasbor database Notion"* berisiko membingungkan anak Desain — celah ini baru tertangkap oleh *feedback* manusia nyata di kolom komentar.
+- **Pemeriksaan accuracy, privacy, dan authority:** Angka (20 responden, 14 mengalami, 23 kejadian, penurunan 65%) diperiksa ulang terhadap catatan Minggu 6–10; tidak ada nama atau akun pribadi peserta yang dimasukkan ke AI maupun ke *post* publik; izin tayang dikonfirmasi manual oleh Dani dan Sita.
+- **Yang tetap dipelajari sebagai manusia:** Menimbang sensitivitas sejarah organisasi saat menjalankan *screenshot test* agar tidak menjatuhkan senior/pengurus lama, dan keberanian mengakui kekeliruan istilah secara terbuka di ruang publik alih-alih menghapus komentar atau mengedit diam-diam.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. **Sita (Sekretaris, sebelum publish):** Meminta penanda *"bukan pengumuman kebijakan final kepanitiaan"* dipindah ke Panel 4 visual, bukan hanya di akhir *caption*, agar aman dari *context collapse* jika gambar di-*share* ulang.
+2. **Staf Divisi Medkom (1 Des di kolom komentar):** Mengkritik istilah *"dasbor database Notion"* yang terkesan hanya untuk divisi operasional/teks.
+3. **Fajar (observer, 1 Des malam):** *"Respon koreksi lo cepat dan nggak defensif, bagus dikasih tag [Pembaruan 1 Des]. Pelajaran pentingnya: kalau bikin publikasi lintas divisi, selalu uji dulu ke minimal satu orang dari divisi kreatif sebelum diposting."*
+
+**Adaptation/replay:** Mengubah seluruh rujukan istilah panduan di templat publik dan *caption* menjadi istilah netral-medium (*"satu halaman rujukan induk — menautkan tabel jadwal operasional maupun board Figma/Drive divisi kreatif"*), serta menyiapkan pengelompokan 14 masukan/komentar publik yang terkumpul sebagai dasar penyusunan FAQ bersama AI secara terkontrol di Minggu 14.
+
+**Next practice:** Sebelum memublikasikan artefak komunikasi lintas latar belakang di masa depan, melakukan *jargon & audience test* langsung kepada minimal satu pembaca dari peran/disiplin yang berbeda (misal Medkom/Desain) — bukan hanya mengandalkan uji pembacaan AI.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---|---|
+| **Person & Character** | 4 | Memetakan 3 level *public persons*; menjaga peran sebagai *student contributor* (bukan juru bicara resmi) dan menempatkannya eksplisit di Panel 4. |
+| **Objective & State** | 4 | *TAIDA map* jelas menuju *primary action* non-manipulatif; batas ukuran sampel dan *uncertainty* dinyatakan eksplisit di Panel 3 & *caption*. |
+| **Repertoire, Language & AI** | 4 | *Screenshot test* berhasil menghapus kalimat menyalahkan senior lama, saran *clickbait* AI ditolak, dan *simplification gap* langsung ditambal melalui *correction log* terbuka. |
+| **Response & Adaptation** | 4 | Mengakui komentar kritis staf Divisi Medkom dalam 3 jam, merevisi *caption* dengan penanda pembaruan transparan, dan memperbaiki templat panduan. |
+| **Agreement, Action & Relationship** | 4 | *Primary action* jelas dan aman secara reputasi, mendapat izin eksplisit Dani/Sita, serta menghasilkan 5 *feedback* anonim + 7 komentar substantif untuk bahan FAQ Minggu 14. |
+
+**Total: 20 / 20 — Sangat Kompeten.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

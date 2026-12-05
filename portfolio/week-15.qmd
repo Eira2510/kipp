@@ -1,10 +1,10 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20 / 20"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
+description: "Integrasi kompetensi komunikasi dan refleksi satu semester."
 categories: [Assessment, Capstone]
 ---
 
@@ -18,8 +18,133 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** Jumat, 4 Desember 2026, pukul 19.30–21.00 WIB (rapat evaluasi penutupan masa transisi sistem koordinasi kepanitiaan STEI-K 25 via Discord Voice Channel, dimajukan dari jadwal awal karena minggu depan memasuki periode UAS), dilanjutkan sesi *replay* 3 menit bersama observer dan Sita pada Sabtu pagi, 5 Desember 2026 pukul 09.15 WIB. Fajar (rekan sesama panitia) hadir sebagai observer khusus yang mencatat enam indikator performa.
+
+**Persons dan relationship:** Saya berperan sebagai **fasilitator rapat dan outgoing system initiator** (bukan pemegang otoritas Ketua Panitia atau operator permanen sistem). Peserta rapat meliputi seluruh pemangku kepentingan utama perjalanan Minggu 5–14: **Dani** (Ketua Panitia), **Sita** (Sekretaris Utama), **Rian** (Kadiv Lapangan & Logistik), **Nadia** (Kadiv Medkom/Desain), dan **Bima** (perwakilan staf baru angkatan 25). Hubungan kerja telah terbangun sejak September–November, termasuk riwayat negosiasi kewenangan di Minggu 10–11 yang menuntut keseimbangan antara hasil aksi dan kapasitas relasi menjelang periode UAS dan eksekusi acara.
+
+**Objective dan initial state:** Data agregat selama masa transisi 2 minggu terakhir (21 Nov – 4 Des) masih berskala kecil dan tanpa kelompok pembanding: di divisi operasional (Project, Acara, Lapangan) pertanyaan berulang stabil turun di kisaran 60–65% dan komunikasi keterbukaan staf meningkat (termasuk staf M yang mengajukan hiatus secara terbuka alih-alih menghilang); di Medkom/Desain, penautan *link* board Figma berjalan 2 kali namun masih bergantung pada pengingat manual saya. Sementara itu, Sita mengeluhkan bahwa pembaruan data halaman induk masih sering menumpuk pada saya secara personal (*single point of failure*). Objective saya: memfasilitasi keputusan kolektif berbasis bukti nyata — lanjut, ubah, atau hentikan — disertai kejelasan *ownership* serta *handover* peran saya, sambil menjaga *dissent* dan relasi antar-divisi.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh peta pemangku kepentingan & rencana awal, ringkasan data + transkrip titik balik adaptasi 4 Desember, catatan 6 poin observer Fajar, hasil *replay* 5 Desember, kesepakatan final + *specific disagreement*, serta kritik AI dan refleksi semester terhimpun lengkap di bawah ini. Kontribusi saya: menyusun rekap data lintas divisi beserta FAQ hasil Minggu 14, membuka rapat, mengakui kesalahan *framing* klaim SOP saat ditantang Sita dan Nadia, merancang skema *handover* yang melepaskan ketergantungan pada diri saya pribadi, menjalankan *replay* koreksi pembukaan, dan menjaga dokumentasi *dissent* Dani tetap utuh.
+
+### 1. Person/Character/State Map dan Performance Plan (Sebelum Rapat 4 Desember)
+
+| Person / Character | Role & Power | Objective / Concern | Initial TAIDA State |
+|---|---|---|---|
+| **Dani** (Ketua Panitia) | Authority tertinggi organisasi | Ingin sistem koordinasi masuk aturan tetap panitia agar tidak melonggar saat periode UAS | **Action mendorong formalisasi** |
+| **Sita** (Sekretaris Utama) | Authority administrasi & arsip | Capek melihat alur masih bergantung pada *reminder* manual Obert; butuh sistem nol beban kejar-kejaran | **Interest bercampur frustrasi administratif** |
+| **Rian** (Kadiv Lapangan) | Pemilik alur teknis lapangan | Melihat manfaat ringkasan WA pagi, tetapi menolak kewajiban administratif yang mengganggu kerja fisik lapangan | **Desire bersyarat** (lindungi kelincahan lapangan) |
+| **Nadia** (Kadiv Medkom/Desain) | Pemilik alur produksi kreatif | Penautan *link* board desain tetap macet bila harus diperbarui manual tanpa jadwal sinkronisasi pasca-pleno | **Attention kritis pada titik macet nyata** |
+| **Bima** (Staf baru angkatan 25) | Power paling rendah | Khawatir aturan tetap memunculkan kembali pengawasan kaku atau skor keaktifan staf saat minggu UAS | **Desire berhati-hati** (butuh proteksi asas non-evaluatif) |
+
+**Performance plan:**
+1. Paparan data transisi 2 menit lengkap dengan batas sampel;
+2. Uji interpretasi data oleh tiap pihak;
+3. Pembahasan celah *ownership* & opsi masa depan;
+4. Negosiasi kesepakatan + *handover* peran saya;
+5. Penutupan eksplisit dengan pencatatan *dissent*.
+
+### 2. Cuplikan Transkrip & Decisive Adaptation (Closed-Loop Moment, 4 Desember)
+
+> **Obert (pembukaan awal):** “Dari masa transisi kemarin, pertanyaan berulang di grup turun lebih dari 60% dan staf baru mulai berani komunikasi terbuka alih-alih menghilang. Data ini membuktikan sistem koordinasi terpadu kita berhasil dan siap disahkan jadi SOP tetap seluruh panitia mulai minggu depan.”
+>
+> **Sita (Sekretaris):** “Bentar Bert — lo bilang 'membuktikan berhasil dan siap jadi SOP tetap', tapi kenyataannya 2 minggu ini lu sendiri yang masih ngejar-ngejar *update* halaman induk sebelum dikirim ke bot WA. Kalau minggu depan masuk UAS dan lu lepas tangan sebagai inisiator, siapa yang nanggung administrasi SOP itu?”
+>
+> **Nadia (Medkom):** “Sama, gua nggak setuju langsung dibikin SOP tetap. Penautan *link* board Figma kemaren emang jalan 2 kali, tapi itu pun karena lu ingetin lewat DM. Masalah tim desain bukan nggak mau koordinasi, tapi nggak punya slot khusus buat sinkronisasi status.”
+>
+> **Bima (Staf baru):** “Iya kak, gua juga khawatir kalau langsung masuk SOP wajib, di minggu UAS nanti temen-temen malah terbebani kewajiban lapor harian padahal lagi fokus ujian.”
+>
+> **Obert (Decisive Adaptation — menghentikan agenda pengesahan SOP):** “Stop dulu. Gua tarik kalimat gua barusan — gua terlalu cepat loncat ke kata 'membuktikan' dan 'sahkan jadi SOP tetap'. Kritik Sita, Nadia, sama Bima nunjukin hal yang nggak kelihatan di angka penurunan 60% tadi: masalah utama kita sekarang bukan desain alatnya lagi, melainkan **kepemilikan beban administrasi (*ownership*)** yang masih bertumpu ke gua pribadi, plus titik macet sinkronisasi Medkom. Kalau kita paksa masuk SOP tetap sekarang, justru bakal mangkrak pas minggu UAS. Jadi gua ubah usulan rapat hari ini: kita nggak lagi bahas pengesahan SOP wajib. Pertanyaan gua ke Sita, Rian, dan Nadia: format koordinasi paling ringan apa yang benar-benar sanggup kalian miliki sendiri tanpa bergantung sama gua, dan kapan gua harus mundur sebagai operator tunggal?”
+>
+> **Sita:** “Kalau nggak pakai halaman induk terpisah yang harus dikejar manual, cukup 1 kolom status sederhana di *sheet* notulensi rapat pleno mingguan yang otomatis dibaca bot — gua sanggup. FAQ hasil koreksi kemarin juga udah rapi buat dipasang di deskripsi grup utama.”
+>
+> **Nadia:** “Buat Medkom, kita nggak butuh *update* mandiri tiap minggu. Cukup 1 slot sinkronisasi 5 menit bareng Sita setiap Kamis sore pasca-pleno buat nempelin *link* board Figma terbaru.”
+>
+> **Dani (Ketua):** “Gua ngerti kendala kalian, tapi menurut gua kalau cuma rekomendasi sukarela tanpa masuk aturan wajib kepanitiaan, pas minggu tenang UAS nanti divisi-divisi bisa aja balik lagi ke kebiasaan lama nyebar info di banyak grup.”
+>
+> **Obert:** “Keberatan Dani valid soal risiko melonggar pas periode UAS. Tapi apakah memaksakan aturan wajib sementara Sita dan Nadia sudah bilang kapasitasnya belum cukup bakal aman buat tim? Gimana kalau rekomendasi ini tetap ditulis sebagai **Rekomendasi Praktik Sukarela per Divisi** selama periode UAS, dan keberatan Dani soal perlunya payung aturan tetap kita catat utuh sebagai *specific disagreement* di notulen evaluasi supaya bisa ditinjau ulang pasca-UAS?”
+>
+> **Dani:** “Oke. Gua tetep nyatet gua nggak setuju kalau nggak ada payung aturan wajibnya, tapi gua setuju rekomendasi plus data transisi kita bawa apa adanya dan di-review lagi habis UAS.”
+
+### 3. Hasil Akhir — Agreement, Handover, Specific Disagreement, dan Relationship Outcome
+
+- **Agreement Eksplisit (disepakati 4 dari 5 pemangku kepentingan dengan catatan dissent Dani):**
+  1. Sistem **tidak** dijadikan SOP wajib kepanitiaan; status resminya adalah **Rekomendasi Praktik Sukarela per Divisi** selama periode UAS.
+  2. **Ownership jelas tanpa ketergantungan pada Obert:** Halaman induk terpisah dihapus dan diganti 1 kolom status pada *sheet* notulensi rapat pleno (*owner*: Sita & masing-masing Kadiv). Dokumen FAQ lintas divisi hasil Minggu 14 (sudah disesuaikan jadwal UAS) dipasang di deskripsi grup utama oleh Sita pada **Senin, 7 Desember 2026**.
+  3. **Penyesuaian Medkom:** Nadia menjalankan sinkronisasi *link* board Figma 5 menit setiap Kamis sore bersama Sita pasca-rapat pleno.
+  4. **Exit & Handover Obert:** Saya menyerahkan seluruh akses templat Notion, konfigurasi bot WA, dan dokumen FAQ kepada Sita dan Rian paling lambat **Sabtu, 12 Desember 2026**, serta secara sadar **berhenti menjadi operator tunggal** agar keberlanjutan sistem berada pada struktur divisi, bukan bergantung pada individu saya.
+- **Specific Disagreement yang Dipertahankan:** Dani tetap mencatat ketidaksetujuannya bahwa tanpa pencantuman dalam aturan wajib kepanitiaan, disiplin koordinasi berisiko melonggar selama masa UAS. *Dissent* ini ditulis resmi di bagian akhir notulen evaluasi.
+- **Relationship Outcome:** Sita mengonfirmasi beban kejar-kejaran administrasinya selesai; Nadia memperoleh alur sinkronisasi realistis (5 menit pasca-pleno) tanpa dipaksa membuat tabel baru; Bima menyatakan asas non-evaluatif bagi staf tetap terlindungi; dan Dani tetap merasa dihormati otoritasnya karena data dan catatan ketidaksetujuannya masuk berkas resmi evaluasi.
+
+### 4. Observer Evidence (Fajar, 6 Butir Evaluasi Capstone) & Replay 5 Desember
+
+- **Asumsi yang diuji:** Asumsi pembuka saya bahwa data transisi *"membuktikan siap jadi SOP tetap"* terpatahkan oleh Sita dan Nadia.
+- **Hidden concern yang ditemukan:** Ketergantungan tersembunyi sistem pada pengingat manual saya pribadi dan macetnya sinkronisasi Medkom tanpa jadwal tetap.
+- **Perubahan repertoire:** Berhenti dari mode advokasi solusi (menghentikan dorongan SOP tetap) menuju mode *facilitation & co-design* batas kapasitas bersama.
+- **Moment state bergerak/mundur:** Saat Sita dan Nadia menolak status SOP tetap, *state* bergeser mundur dari *Action* semu ke *Interest/Negotiation* atas *ownership* yang realistis.
+- **Komitmen eksplisit:** Pemindahan kolom status ke notulensi pleno, pemasangan FAQ 7 Des oleh Sita, sinkronisasi Kamis sore Nadia, serta *exit handover* 12 Des oleh Obert.
+- **Kritik spesifik observer untuk perbaikan (*Replay*):** Fajar mencatat: *"Perubahan sikap lo di menit ke-10 itu tepat, tapi kalimat pembuka lo ('data membuktikan berhasil dan siap disahkan') kedengaran terlalu kuat untuk sampel 2 minggu."*
+- **Bukti Replay 3 Menit (Sabtu, 5 Desember pukul 09.15 WIB bersama Fajar & Sita):** Saya mengulang penyampaian pembukaan di depan Fajar dan Sita dengan *framing* baru:
+  > *"Data kecil masa transisi ini mengindikasikan pola keterbukaan meningkat — pertanyaan berulang turun 65% dan staf berani berkomunikasi terbuka alih-alih menghilang. Namun, ketergantungan pengingat manual pada saya dan titik macet sinkronisasi Medkom menunjukkan masih ada celah ownership yang perlu kita uji bersama hari ini sebelum memutuskan lanjut, berubah, atau berhenti."*
+  Fajar mengonfirmasi: *"Nah, pembukaan yang ini langsung mengajak orang menguji interpretasi bersama tanpa membuat Sita atau Nadia langsung pasang posisi defensif dari menit pertama."*
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Menyatukan bacaan peran, kuasa, dan beban tiap *person* (Dani yang mengejar kepastian aturan sebelum UAS, Sita yang kewalahan administrasi, Nadia yang fokus pada sinkronisasi desain realistis, Rian dan Bima yang menjaga budaya operasional ringan), sekaligus menata ulang *character* saya sendiri dari "inisiator/operator" menjadi "fasilitator yang menyerahkan kepemilikan". |
+| **Objective & state** | Komunikasi bekerja penuh sebagai *closed loop*: ketika respons Sita dan Nadia memperlihatkan bahwa *state* kelompok belum berada di *Action* untuk SOP permanen, saya memperbarui hipotesis di tempat, melepaskan target pengesahan wajib, dan mengelola ketidakpastian kapasitas bersama-sama. |
+| **Repertoire & language** | Menggabungkan paparan ringkas berbasis batas sampel, *de-escalation* saat ditantang (*"gua tarik kalimat gua barusan"*), pemetaan ulang *ownership*, hingga perbaikan bahasa klaim kausal pada sesi *replay* 5 Desember (*"membuktikan"* $\rightarrow$ *"mengindikasikan... masih ada celah yang perlu kita uji"*). |
+| **Response & adaptation** | Penolakan Sita dan Nadia langsung menghasilkan *decisive adaptation*: membatalkan agenda SOP tetap, meniadakan halaman induk terpisah, melahirkan slot sinkronisasi Kamis sore Medkom, serta menetapkan tanggal keluar saya sebagai operator (12 Desember). |
+| **Agreement/action** | Menyeimbangkan aksi dan relasi secara utuh (*"a good no is better than a bad yes"*): kesepakatan akhir lebih sempit dari ambisi awal saya, namun jauh lebih *feasible* karena memiliki *owner* nyata, tanggal aksi (7 Des FAQ, 12 Des *handover*), dan tetap merawat *specific disagreement* Dani. |
+| **Relationship outcome** | Semua pihak menutup proses transisi dengan rasa didengar dan tanpa kelelahan relasi; tidak ada yang merasa dijebak oleh komitmen palsu menjelang periode sibuk UAS. |
+
+## Penggunaan AI
+
+AI (Claude 3.5 Sonnet) **tidak** digunakan selama rapat maupun saat menuliskan refleksi pribadi. AI hanya dipakai **sesudah** rapat 4 Desember untuk menguji kelengkapan draf notulen terhadap lima pertanyaan *AI judgment*:
+1. **Peran AI yang dipilih:** *Mirror/Checker* pasca-rapat — memeriksa apakah draf notulen saya menyamarkan keberatan Dani atau melebih-lebihkan kesimpulan data 2 minggu.
+2. **Mengapa tidak lebih banyak atau lebih sedikit AI:** Tidak dipakai sebagai *Mediator* atau *Facilitator* langsung saat rapat karena dinamika di ruangan menyangkut kepercayaan, kelelahan relasi antar-divisi, dan ketimpangan kuasa yang hanya dapat dirasakan oleh manusia. Memakainya sebatas pengecek kelengkapan notulen sudah cukup.
+3. **Data dan authority yang diberikan:** Hanya ringkasan teks notulen yang disamarkan nama lengkapnya; tanpa transkrip verbatim Discord, tanpa data pribadi staf M atau Bima, dan tanpa otoritas membuat keputusan.
+4. **Apa yang direvisi atau ditolak manusia:** AI mengusulkan satu rekomendasi tambahan pada notulen: *"Tetapkan KPI target pembaruan status 90% untuk seluruh divisi selama minggu UAS agar sistem tetap terukur."* Saya **menolak** usulan tersebut karena secara langsung bertentangan dengan keputusan nyata rapat (Sita, Bima, Nadia, dan Rian sudah sepakat menjaga asas non-evaluatif tanpa skor wajib).
+5. **Siapa yang bertanggung jawab jika output salah:** Sepenuhnya saya sebagai penyusun notulen sebelum dibagikan ke seluruh peserta rapat untuk koreksi faktual.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Kritik langsung Sita & Nadia selama rapat membongkar titik buta *ownership* yang luput dari data angka; catatan observer Fajar menyoroti *overclaim* kata *"membuktikan"* pada pembukaan awal dan memvalidasi perbaikannya saat *replay* 5 Desember.
+
+**Adaptation/replay:** Mengubah pembukaan presentasi data saat *replay* 5 Desember bersama Fajar dan Sita dari klaim *"membuktikan berhasil"* menjadi *"mengindikasikan pola keterbukaan meningkat... sementara celah ownership perlu kita uji bersama"*, serta mentransformasikan desain sistem pasca-rapat menjadi sinkronisasi 5 menit pasca-pleno dan pelacakan 1 kolom tanpa halaman induk terpisah.
+
+**Refleksi satu semester (Minggu 1 $\rightarrow$ Minggu 15):**
+1. **Default lama saya:** Di awal semester (Minggu 1–2), ketika menemukan ketidaksesuaian rencana — seperti anggota tim futsal yang *tilt* atau rapat angkatan yang bertele-tele — *default* otomatis saya adalah menjadi *"Enforcer"* yang berfokus mencari siapa yang salah atau langsung menyodorkan solusi sepihak untuk menyelesaikan masalah secepatnya.
+2. **Evidence perubahan saya:** Di Minggu 2 saya mulai belajar menunda reaksi dengan jurnal *fact–story–pertanyaan*; di Minggu 5 asumsi "Divisi Lapangan kurang disiplin" dibalikkan oleh *constraint* H-7 Rian; di Minggu 6–11 saya belajar bergerak bertahap melewati TAIDA dan menghentikan keputusan sepihak saat Bima serta Nadia diam; dan di Capstone Minggu 15 saya secara nyata menarik klaim pengesahan SOP tetap saat Sita dan Nadia mengungkap celah *ownership*, lalu rela melepas posisi operator pada 12 Desember.
+3. **Character communicator yang ingin saya bangun:** Fasilitator dan rekan kerja yang memadukan *humility* (berani mengakui asumsi dan keterbatasan data), *courage* (mengangkat suara yang diam dan menghentikan *false consensus*), *care* (melindungi orang berkuasa rendah seperti Bima, staf M, dan Mang Asep), serta *accountability* (membuat kesepakatan dengan *owner* dan batas waktu nyata, bukan janji kabur).
+4. **Satu relationship habit saya:** Sebelum menyimpulkan alasan di balik sikap atau keheningan orang lain, saya membiasakan diri menyebut observasi faktual terlebih dahulu lalu bertanya untuk menguji interpretasi saya — dan di akhir diskusi memberi ruang khusus untuk keberatan yang belum terucap.
+5. **Aturan pribadi saya untuk AI:** AI boleh membantu saya mempersiapkan skenario (*Coach*), menerjemahkan jargon lintas audiens (*Translator*), atau mengaudit ambiguitas draf (*Mirror/Copilot*) **hanya dengan data tersamarkan**; namun AI dilarang menulis komunikasi dengan risiko relasi tinggi (curhat personal, permohonan maaf, konflik) maupun menetapkan komitmen atau otoritas atas nama manusia.
+
+**Next practice:** Menerapkan protokol *closed-loop communication* dan pembatasan klaim data ini langsung saat proses *handover* sistem kepanitiaan pada 12 Desember 2026 serta di proyek kerja sama tingkat lanjut semester depan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---|---|
+| **Person & Character** | 4 | Memetakan 5 pemangku kepentingan lintas *power*, *authority*, & *state*; secara sadar mengubah peran pribadi (menyerahkan *ownership* & keluar dari posisi operator). |
+| **Objective & State** | 4 | Mengintegrasikan data kecil dengan *uncertainty* jujur; mengenali pergeseran *state* mundur ketika Sita & Nadia menolak SOP tetap. |
+| **Repertoire, Language & AI** | 4 | Memadukan paparan, *de-escalation*, fasilitasi *dissent*, *replay* perbaikan *framing* pembukaan (5 Des), dan jawaban lengkap atas 5 prinsip *AI judgment*. |
+| **Response & Adaptation** | 4 | *Decisive adaptation* menghentikan dorongan pengesahan SOP wajib di tengah rapat dan merancang ulang sistem pelacakan + sinkronisasi 5 menit berdasarkan respons aktual. |
+| **Agreement, Action & Relationship** | 4 | Kesepakatan eksplisit (status sukarela, FAQ 7 Des, sinkronisasi Kamis, *exit handover* 12 Des) + *specific disagreement* Dani terjaga utuh dengan relasi kerja tetap sehat. |
+
+**Total: 20 / 20 — Sangat Kompeten.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
