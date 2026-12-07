@@ -1,0 +1,407 @@
+---
+title: "Infografik dan presentasi akurat"
+subtitle: "Dari paper ke visual yang bisa dipertanggungjawabkan"
+author: "Obert Chandra — 18225039 · Tim 09"
+date: "2026-12-07"
+date-format: "long"
+status: "Dalam proses"
+format:
+  revealjs:
+    theme: [default, ../../slides/slides.scss]
+    width: 1600
+    height: 900
+    margin: 0.06
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    hash: true
+    history: true
+    transition: fade
+    background-transition: fade
+    center: false
+    navigation-mode: linear
+    preview-links: auto
+    chalkboard: true
+    footer: "Tim 09 · Tema 05 · UAS KIPP 2026"
+---
+
+## Target
+
+::: {.eyebrow}
+TAIDA · T
+:::
+
+<div class="big-idea">
+Satu paper. Satu halaman. Setiap angka harus bisa ditunjuk sumbernya.
+</div>
+
+::: {.flow}
+**Pengguna**  
+Mahasiswa S1 yang meringkas paper menjadi infografik atau slide
+
+**Masalah**  
+Visual terlihat meyakinkan, tetapi angka dan klaimnya mudah bergeser
+
+**Target**  
+Paket visual yang akurat, tertelusur, dan siap diuji
+:::
+
+::: {.notes}
+Target bukan “membuat infografik yang bagus”, tetapi membuat infografik yang setiap angkanya dapat dipertanggungjawabkan. Penggunanya mahasiswa S1 yang harus mengubah paper menjadi poster, infografik, atau slide.
+:::
+
+## Attention
+
+::: {.eyebrow}
+TAIDA · A
+:::
+
+::: {.contrast}
+**Draf yang terdengar wajar**
+
+> “Efek terlihat di semua disiplin STEM yang diteliti.”
+
+**Apa kata paper**
+
+> “Besar efek tidak berbeda signifikan antarbidang STEM.”
+
+:::
+
+<div class="activity">
+<strong>Di sinilah masalahnya.</strong> Kalimat yang paling meyakinkan justru sering merupakan kalimat yang paling perlu diperiksa.
+</div>
+
+::: {.notes}
+Pembukaan ini memakai kesalahan nyata dari draf v0.1. AI meringkas paper dengan kalimat yang terdengar masuk akal, tetapi melebih-lebihkan temuan. Paper justru melaporkan tidak ada perbedaan signifikan antarbidang.
+:::
+
+## Mengapa mudah terjadi
+
+::: {.flow.compact}
+**AI memampatkan**  
+Kualifikasi dan batasan hilang saat teks diringkas
+
+**Angka kehilangan konteks**  
+Hasil ukur, turunan, dan perkiraan tampak setara
+
+**Pembaca tidak membuka paper**  
+Visual langsung dipercaya sebagai “fakta”
+:::
+
+<div class="big-idea">
+Bantuan AI menurunkan biaya membuat visual—dan juga biaya membuat kesalahan.
+</div>
+
+::: {.notes}
+Tiga penyebab saling menguatkan. AI mempercepat produksi, angka mudah dikutip tanpa konteks, dan pembaca jarang membuka sumber. Akibatnya, kesalahan pada visual bisa menyebar lebih cepat daripada koreksinya.
+:::
+
+## Kasus: Freeman dkk. (2014)
+
+::: {.eyebrow}
+Meta-analisis · PNAS 111(23): 8410–8415
+:::
+
+::: {.flow}
+**225**  
+studi mata kuliah STEM sarjana
+
+**158**  
+studi meneliti nilai ujian
+
+**67**  
+studi meneliti tingkat kegagalan
+:::
+
+<div class="activity">
+<strong>Dua cabang data, dua jenis bukti.</strong> Nilai ujian dan tingkat kegagalan tidak boleh digabung menjadi satu narasi.
+</div>
+
+::: {.notes}
+Paper ini dipilih karena temuannya kuat, ringkas, dan penuh jebakan komunikasi. Ada 225 studi, tetapi tidak semuanya menyumbang angka yang sama: 158 untuk nilai ujian, 67 untuk tingkat kegagalan.
+:::
+
+## Temuan utama
+
+::: {.flow}
+**33,8% vs 21,8%**  
+tingkat gagal ceramah vs active learning
+
+**12 poin persen**  
+selisih tingkat kegagalan
+
+**1,5× / 55%**  
+risiko relatif, dari odds ratio 1,95
+:::
+
+<div class="activity">
+<strong>Satu perbandingan, tiga cara membaca.</strong> Jangan tampilkan seolah tiga temuan yang berbeda.
+</div>
+
+::: {.notes}
+Angka intinya 33,8% versus 21,8%. Selisihnya 12 poin persen. Rasio risiko 1,5 kali diturunkan dari odds ratio 1,95. Angka 55% adalah cara lain membaca kontras yang sama, bukan temuan terpisah.
+:::
+
+## Membaca angka dengan benar
+
+::: {.contrast}
+**Jangan campur**
+
+*Odds ratio* 1,95  
+*Rasio risiko* 1,5  
+*Kenaikan* 55%
+
+**Jangan samakan**
+
++0,47 SD  
+hasil ukur
+
+“sekitar 6%”  
+perkiraan penulis
+:::
+
+<div class="activity">
+<strong>Label adalah bagian dari data.</strong> Tanpa label, pembaca akan menganggap perkiraan sebagai hasil pengukuran.
+</div>
+
+::: {.notes}
+Ini slide yang paling penting untuk akurasi. OR, RR, dan persentase kenaikan bukan tiga temuan yang berbeda. Demikian juga +0,47 SD dan “sekitar 6%”: yang pertama hasil ukur, yang kedua perkiraan penulis.
+:::
+
+## Infografik v1.1
+
+:::: {.columns}
+::: {.column width="35%"}
+![](https://raw.githubusercontent.com/azral1962/kipp-triune-academic-commons/main/visuals/05-visualization-presentation/infografik-freeman-v1.1.png){width="88%"}
+:::
+
+::: {.column width="65%"}
+::: {.eyebrow}
+Bentuk mengikuti bukti
+:::
+
+::: {.small}
+- *Icon array* 100 orang, bukan batang dengan sumbu terpotong
+- 33,8% dan 21,8% ditulis sebagai persentase asli
+- +0,47 SD sebagai angka utama; “sekitar 6%” diberi label **perkiraan penulis**
+- Batasan studi tampil di kotak sendiri
+:::
+
+<div class="scenario">
+<strong>Prinsip:</strong> visual tidak boleh membuat perbedaan tampak lebih besar daripada datanya.
+</div>
+:::
+::::
+
+::: {.notes}
+Infografik v1.1 memakai icon array agar pembaca awam melihat “34 dari 100” dan “22 dari 100”. Sumbu yang terpotong dihindari. Angka +0,47 SD dan label “perkiraan penulis” adalah keputusan komunikasi, bukan sekadar estetika.
+:::
+
+## VKS: kontrak sebelum desain
+
+::: {.eyebrow}
+Visual Knowledge Specification
+:::
+
+::: {.flow.compact}
+**Paper**  
+Abstrak, Results, Discussion, Fig.
+
+**VKS**  
+8 elemen: masalah, definisi, metode, cabang data, 3 hasil, batasan
+
+**Visual**  
+Diagram, icon array, angka besar, kotak batasan
+
+**Verifikasi**  
+12 angka + lokasi sumber
+
+**Uji**  
+5 pertanyaan, 2 pembaca luar
+:::
+
+<div class="activity">
+<strong>Desain dimulai dari “apa yang harus benar”, bukan “apa yang terlihat bagus”.</strong>
+</div>
+
+::: {.notes}
+VKS disusun sebelum layout. Isinya delapan elemen paper yang dipetakan ke bentuk visual dan bukti sumber. Ini mencegah tim mulai dari template kosong lalu mencari angka yang cocok.
+:::
+
+## Koreksi pertama
+
+::: {.eyebrow}
+Jejak perbaikan · v0.1
+:::
+
+::: {.contrast}
+**Sebelum**
+
+“Efek terlihat di semua disiplin STEM yang diteliti.”
+
+**Sesudah**
+
+“Besar efek tidak berbeda signifikan antarbidang STEM.”
+:::
+
+<div class="activity">
+<strong>Kesalahan tipe kompresi:</strong> kualifikasi “tidak berbeda signifikan” hilang saat paper diringkas.
+</div>
+
+::: {.notes}
+Koreksi pertama menemukan bahwa AI menghilangkan kualifikasi penting. Angkanya tidak salah; kalimatnya yang melebih-lebihkan. Ini menunjukkan verifikasi tidak cukup memeriksa angka.
+:::
+
+## Koreksi kelima: kesalahan kembali
+
+::: {.eyebrow}
+Jejak perbaikan · v1.0 → v1.1
+:::
+
+::: {.contrast}
+**v1.0**
+
+“Besarnya efek **berbeda secara signifikan** antarbidang STEM.”
+
+**v1.1**
+
+“Besar efek **tidak berbeda signifikan** antarbidang STEM.”
+:::
+
+<div class="big-idea">
+Audit manusia juga bisa keliru. Verifikasi harus diulang setiap kali representasi berubah.
+</div>
+
+::: {.notes}
+Ini temuan paling penting. Kalimat yang sudah dikoreksi muncul lagi dalam bentuk lain saat layout diubah di Canva. Kesalahan baru tertangkap lewat pengecekan ulang kalimat oleh Azka dengan bantuan AI, lalu dicocokkan manual ke Results.
+:::
+
+## Uji pembaca
+
+::: {.eyebrow}
+U01 dan U02 · 6 Desember 2026
+:::
+
+::: {.flow}
+**5/5**  
+U01 menjawab benar
+
+**5/5**  
+U02 menjawab benar
+
+**2/2**  
+penguji di luar tim
+:::
+
+- Keduanya menyebut 33,8% vs 21,8% dan selisih 12 poin persen
+- Keduanya membedakan “sekitar 6%” dari +0,47 SD
+- Keduanya menyebut batasan: bukan uji acak, dosen sukarela
+
+<div class="scenario">
+<strong>U02 sempat mengira +0,47 SD sama dengan 6%.</strong> Setelah membaca label “perkiraan penulis”, ia menjawab benar.
+</div>
+
+::: {.notes}
+Uji pembaca menunjukkan pesan sampai. U02 sempat bingung, tetapi label membantu. Ini bukti bahwa label bukan formalitas. Namun, hasil ini belum menguji seluruh kalimat dalam infografik.
+:::
+
+## Yang tidak tertangkap uji
+
+::: {.eyebrow}
+Batas bukti
+:::
+
+::: {.flow.compact}
+**Cakupan**  
+5 pertanyaan tidak menyentuh kalimat Dasar Data
+
+**Sampel**  
+2 penguji, prodi dan angkatan yang sama
+
+**Versi**  
+Catatan uji menyebut v0.2; jawaban memakai istilah v1.0
+
+**Waktu**  
+Presentasi 7 slide belum dilatih dengan timer
+:::
+
+<div class="activity">
+<strong>Lulus uji ≠ akurat menyeluruh.</strong> Uji membuktikan butir yang ditanyakan, bukan semua klaim.
+</div>
+
+::: {.notes}
+Ini bagian kejujuran metodologis. Uji 5/5 bagus, tetapi pertanyaannya tidak mencakup kalimat yang kemudian salah. Sampelnya juga kecil dan homogen. Karena itu, klaim yang boleh dibuat harus dibatasi.
+:::
+
+## II · CI · AI
+
+::: {.flow}
+**II**  
+Membaca sumber, memutuskan, menulis, mempertanggungjawabkan koreksi
+
+**CI**  
+Review lintas tim, tabel bersama, uji pembaca di luar tim
+
+**AI**  
+Membantu membaca, membuat draf SVG, menyusun alternatif, memeriksa kalimat
+:::
+
+<div class="big-idea">
+AI mempercepat produksi. CI memperluas pemeriksaan. II memegang tanggung jawab.
+</div>
+
+::: {.notes}
+II terlihat pada verifikasi 12 angka oleh Obert dan koreksi v1.1 oleh Azka. CI terlihat pada review Jevon, uji U01/U02 oleh Sarah, dan review lintas tim. AI membantu membaca dan membuat draf, tetapi tidak menjadi penentu kebenaran.
+:::
+
+## TAIDA: dari target ke tindakan
+
+::: {.flow.compact}
+**Target**  
+Visual yang dapat dipertanggungjawabkan
+
+**Attention**  
+Kalimat “semua disiplin” yang ternyata salah
+
+**Interest**  
+Hasil ukur vs turunan vs perkiraan
+
+**Desire**  
+Percaya diri karena setiap angka punya sumber
+
+**Action**  
+Checklist sebelum visual dibagikan
+:::
+
+<div class="scenario">
+<strong>TAIDA etis:</strong> daya tarik tidak dibangun dari angka yang dilebih-lebihkan, tetapi dari kejelasan tentang apa yang benar dan apa yang belum diuji.
+</div>
+
+::: {.notes}
+TAIDA dipakai sebagai alur pengalaman pembaca. Target menetapkan standar bukti. Attention memakai kesalahan nyata. Interest menjelaskan jenis angka. Desire adalah kepercayaan diri yang lahir dari ketertelusuran. Action adalah checklist.
+:::
+
+## Action: lima langkah
+
+::: {.eyebrow}
+Sebelum visual dibagikan
+:::
+
+1. **Catat angka dan lokasinya** di paper.
+2. **Klasifikasikan klaim:** hasil ukur, turunan, atau perkiraan.
+3. **Pilih bentuk yang tidak memotong skala.**
+4. **Periksa ulang setiap kalimat** setelah tata letak berubah.
+5. **Uji dengan pembaca di luar tim:** pesan, proses, angka, klaim, batasan.
+
+<div class="big-idea">
+Visual yang akurat membuat penyaji siap ditanya—bukan hanya siap tampil.
+</div>
+
+<div class="small muted">
+Sumber: Freeman dkk. (2014), PNAS 111(23): 8410–8415; C-V01 Tim 09–10.
+</div>
+
+::: {.notes}
+Ini ajakan tindakan yang konkret. Lima langkah ini bisa dipakai ulang untuk paper lain. Penutupnya: tujuan akhir bukan visual yang paling menarik, tetapi komunikasi akademik yang bisa dipertanggungjawabkan.
+:::

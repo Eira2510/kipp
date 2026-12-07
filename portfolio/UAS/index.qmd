@@ -1,12 +1,22 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Dalam proses — paper dan slide tersedia"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim:** Tim 09 — Tema 05 *AI for Visualization & Presentation*  
+**Anggota:** Azka Atha'Us Salam (`18225011`, L/C), Obert Chandra (`18225039`, C), Natasha Aurellia (`18225101`, K), Sarah Christine R. Tambunan (`18225065`, S), Muhammad Kafka Ghaisan Yusuf (`18225107`, P)  
+**Repo resmi:** [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons)  
+**Periode:** Desember 2026  
+**Status:** Dalam proses. Makalah dan slide showcase sudah tersedia; halaman 01, 02, dan 04 masih dilengkapi dengan bukti Issue, PR, review, dan refleksi individual.
 
+## Paper dan slide showcase
+
+- [Makalah — Infografik dan Presentasi Akurat](paper.qmd)
+- [Slide showcase — 16 slide](slides.qmd)
+
+## Bukti portfolio
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -15,6 +25,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
+- [x] Makalah dan slide showcase tersedia serta saling tertaut.
 - [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
 - [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
 - [ ] Bukti showcase dan refleksi seluruh anggota tersedia.

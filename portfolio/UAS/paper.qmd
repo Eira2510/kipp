@@ -1,0 +1,231 @@
+---
+title: "Infografik dan Presentasi Akurat"
+subtitle: "Studi Kasus Penerjemahan Meta-analisis Freeman dkk. (2014) menjadi Paket Komunikasi Visual dengan Verifikasi Manusia dan Bantuan AI"
+author: "Obert Chandra — 18225039 · Tim 09"
+date: "2026-12-07"
+date-format: "long"
+lang: id
+status: "Dalam proses"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    link-external-newwindow: true
+    smooth-scroll: true
+    fig-cap-location: bottom
+    tbl-cap-location: top
+    lightbox: true
+---
+
+## Abstrak {.unnumbered}
+
+Makalah ini menganalisis proses penerjemahan artikel meta-analisis Freeman dkk. (2014) tentang *active learning* menjadi paket komunikasi visual yang akurat: diagram proses, infografik satu halaman, dan rancangan presentasi tujuh slide. Persoalannya bukan sekadar estetika, melainkan risiko bahwa visual yang dibantu AI terlihat meyakinkan tetapi memuat angka yang salah, klaim yang dilebih-lebihkan, atau batasan studi yang hilang. Dengan pendekatan studi kasus kualitatif, Tim 09–10 menyusun *Visual Knowledge Specification* (VKS), memverifikasi 12 angka ke bagian paper asli, menguji pembaca U01 dan U02 dengan lima pertanyaan, serta mencatat lima jejak koreksi. Hasilnya, 12 dari 12 angka memiliki lokasi sumber dan diperiksa manusia; U01 dan U02 menjawab 5 dari 5 pertanyaan; namun satu kalimat yang telah dikoreksi muncul kembali saat tata letak diubah dan baru tertangkap pada audit berikutnya. Temuan ini menunjukkan bahwa verifikasi bukan cap akhir, melainkan siklus yang harus diulang setiap kali representasi berubah. Peran II tampak pada penilaian dan keputusan, CI pada review serta uji pengguna, dan AI pada penyusunan alternatif visual yang tetap harus diperiksa. TAIDA digunakan untuk merancang alur komunikasi dari target hingga tindakan.
+
+**Kata kunci:** infografik, presentasi akademik, verifikasi, TAIDA, *triune intelligence*, *active learning*
+
+## Pendahuluan
+
+Infografik dan slide adalah bentuk komunikasi yang sering diperlakukan sebagai pekerjaan desain, padahal keduanya juga merupakan pekerjaan pembuktian. Ketika sebuah paper diringkas menjadi satu halaman, pembaca menerima angka, perbandingan, dan kesimpulan tanpa selalu membuka sumber aslinya. Akibatnya, kesalahan kecil pada visual dapat berubah menjadi “fakta” yang beredar lebih cepat daripada koreksinya. Masalah ini makin relevan karena AI generatif dapat menghasilkan draf visual dalam hitungan menit, tetapi juga dapat memampatkan, membulatkan, atau mengubah klaim tanpa jejak yang mudah terlihat.
+
+Kasus C-V01 dalam Triune Academic Commons mengambil persoalan tersebut secara langsung. Tim 09 memegang VKS, diagram proses, dan infografik; Tim 10 memegang sisi presentasi. Paper sumbernya adalah meta-analisis Freeman dkk. (2014) di *Proceedings of the National Academy of Sciences* tentang pengaruh *active learning* terhadap performa mahasiswa STEM. Paper itu dipilih karena temuannya ringkas dan kuat, tetapi mengandung beberapa jebakan komunikasi: rasio odds berubah menjadi rasio risiko, ukuran efek dinyatakan dalam satuan simpangan baku, dan angka “sekitar 6%” merupakan perkiraan penulis, bukan hasil pengukuran langsung.
+
+Makalah ini menjawab tiga pertanyaan. Pertama, kebutuhan pengguna seperti apa yang mendorong perlunya panduan visual yang akurat? Kedua, kesalahan apa yang muncul ketika paper diterjemahkan menjadi infografik dengan bantuan AI, dan bagaimana kesalahan itu ditangkap? Ketiga, bagaimana peran kecerdasan individual (II), kecerdasan kolektif (CI), dan kecerdasan artifisial (AI) serta alur TAIDA membentuk proses tersebut?
+
+Kontribusi makalah ini bukan menawarkan templat desain yang paling menarik, melainkan menunjukkan bahwa akurasi visual adalah hasil komunikasi, bukan sifat bawaan gambar. Temuan utamanya adalah perlunya **audit dua arah**: memeriksa keluaran AI, lalu memeriksa kembali koreksi manusia. Dalam kasus ini, koreksi manusia sempat mengalami kekeliruan yang sama dalam bentuk berbeda, dan kesalahan itu hanya tertangkap karena kalimat diperiksa ulang setelah tata letak berubah.
+
+## Kerangka Konseptual
+
+### TAIDA sebagai alur pengalaman pembaca
+
+TAIDA—*Target, Attention, Interest, Desire, Action*—dipakai untuk memastikan bahwa paket visual tidak berhenti pada “terlihat bagus”, tetapi bergerak menuju tindakan yang dapat diperiksa. **Target** adalah kemampuan yang dituju: mahasiswa S1 dapat menyajikan temuan paper tanpa melebih-lebihkan isinya. **Attention** dibuka dengan contoh kesalahan yang nyata, yaitu kalimat yang terdengar wajar tetapi bertentangan dengan paper. **Interest** dibangun dengan membedakan hasil ukur, hasil turunan, dan perkiraan penulis. **Desire** muncul ketika penyaji tahu bahwa setiap angka dapat ditunjukkan sumbernya, sehingga ia lebih percaya diri saat ditanya. **Action** diwujudkan dalam checklist lima langkah yang dapat dipakai sebelum visual dibagikan.
+
+Dalam kasus ini, TAIDA tidak dipakai sebagai taktik persuasi yang menutupi ketidakpastian. Sebaliknya, *desire* justru dibangun dari kejujuran: pembaca tidak dijanjikan visual yang paling dramatis, tetapi visual yang dapat dipertanggungjawabkan.
+
+### PUDAL sebagai siklus kerja
+
+Jika TAIDA adalah alur pengalaman pembaca, PUDAL adalah mesin kerja tim. Tahap **Perceive** dilakukan dengan membaca abstrak, *Results*, *Discussion*, dan gambar utama paper. Tahap **Understand** memeriksa makna setiap angka: mana yang diukur, mana yang diturunkan, dan mana yang merupakan perkiraan. Tahap **Decide** membandingkan alternatif visual, misalnya diagram batang versus *icon array*. Tahap **Act** menghasilkan draf infografik dan presentasi. Tahap **Learn** diisi dengan verifikasi manusia, uji pembaca, dan audit ulang setelah revisi.
+
+Pemisahan TAIDA dan PUDAL penting karena keduanya menjawab risiko yang berbeda. TAIDA menjaga agar pesan sampai dan menggerakkan pembaca; PUDAL menjaga agar pesan itu tidak berubah maknanya selama proses produksi.
+
+### II, CI, dan AI
+
+Kerangka *triune intelligence* dalam proyek ini membagi kerja menjadi tiga lapis yang saling bergantung. **II** adalah penilaian individual: membaca sumber, memutuskan angka mana yang layak dipakai, menulis, dan mempertanggungjawabkan koreksi. **CI** adalah kecerdasan kolektif: pembagian peran, tabel verifikasi bersama, review lintas tim, dan uji pengguna di luar tim. **AI** adalah instrumen yang mempercepat pembacaan, pembuatan alternatif visual, dan penyusunan draf kalimat.
+
+Pembagian ini tidak berarti AI menjadi penentu kebenaran. AI tidak memiliki tanggung jawab akademik dan tidak dapat menanggung akibat dari klaim yang salah. Karena itu, keluaran AI harus masuk ke ruang pemeriksaan II dan CI. Sebaliknya, II dan CI juga tidak otomatis benar. Kasus ini menunjukkan bahwa koreksi manusia dapat keliru, sehingga CI perlu menyediakan mekanisme audit, bukan hanya persetujuan.
+
+### Prinsip komunikasi visual
+
+Empat prinsip dipakai sebagai penyaring keputusan. Pertama, **ketertelusuran**: setiap angka harus punya lokasi sumber di paper. Kedua, **klasifikasi klaim**: hasil ukur, hasil turunan, dan perkiraan penulis harus dibedakan. Ketiga, **integritas bentuk**: grafik tidak boleh memotong sumbu atau memilih bentuk yang membuat perbedaan tampak lebih besar daripada datanya. Keempat, **kelengkapan konteks**: batasan studi harus tampil di visual, bukan hanya di catatan kaki.
+
+Prinsip-prinsip itu dituangkan dalam VKS sebelum tata letak dibuat. VKS berfungsi sebagai kontrak komunikasi: ia menentukan elemen paper mana yang harus muncul, dalam bentuk apa, dan dengan bukti sumber apa. Dengan demikian, desain tidak dimulai dari “apa yang terlihat bagus”, tetapi dari “apa yang harus benar”.
+
+## Metode
+
+Makalah ini menggunakan studi kasus kualitatif dengan unit analisis berupa pernyataan visual: angka, kalimat, label, dan keputusan bentuk yang muncul dalam paket C-V01. Sumber data terdiri atas paper Freeman dkk. (2014) versi akses terbuka, empat wawancara calon pengguna (R01–R04), tabel verifikasi 12 angka, lima catatan jejak perbaikan, catatan uji pembaca U01 dan U02, serta riwayat PR dan review di repositori Triune Academic Commons.
+
+Prosedur analisis berjalan dalam enam langkah. Pertama, tim menyusun VKS dengan delapan elemen paper: masalah dan tujuan, definisi, metode, cabang data, tiga hasil utama, dan batasan. Kedua, tim mengekstrak 12 angka kunci beserta lokasi sumbernya. Ketiga, Obert memverifikasi angka-angka itu secara manual ke paper asli dan membuat infografik v1.0. Keempat, tim membandingkan alternatif visual dan memilih bentuk yang tidak memotong skala. Kelima, Sarah menjalankan uji pembaca dengan lima pertanyaan kepada dua mahasiswa di luar Tim 09–10. Keenam, tim menyusun rancangan presentasi tujuh slide dengan alur TAIDA dan mencatat bagian yang belum diuji.
+
+Uji pembaca memakai lima pertanyaan: (1) apa pesan utama infografik; (2) bagaimana urutan proses studi dari data sampai kesimpulan; (3) di kelas mana tingkat kegagalan lebih tinggi dan berapa persen; (4) apakah “6%” merupakan hasil pengukuran langsung; dan (5) sebutkan satu batasan studi. Pertanyaan-pertanyaan ini sengaja mencakup pesan, proses, angka, jenis klaim, dan batasan, bukan hanya kemampuan membaca angka besar.
+
+Secara etis, kasus ini hanya memakai paper akses terbuka. Tidak ada data pribadi yang dipublikasikan; wawancara dan uji pengguna ditulis dengan kode anonim. Bantuan AI dicatat pada bagian tersendiri, termasuk bagian yang dipakai, diperiksa, dan ditolak.
+
+## Temuan dan Pembahasan
+
+### Kebutuhan pengguna: bukan sekadar tampilan
+
+Empat wawancara memperlihatkan pola yang konsisten. R01, mahasiswa Teknik Tenaga Listrik, kesulitan mengubah data harian menjadi grafik dan pernah menerima data AI yang berbeda dari data aslinya. R02, mahasiswa Teknik Informatika, sering membuat poster, infografik, dan slide dari paper; ia menilai AI kerap menukar atau mengarang angka serta menghilangkan batasan penelitian. R03, mahasiswa Teknik Industri, kesulitan memilih poin utama dan jenis grafik, dan pernah salah menyalin satuan atau angka dari tabel paper. R04, mahasiswa Aktuaria, lebih terhambat oleh kepadatan tata letak dan menerima masukan yang saling bertentangan dari dosen dan teman.
+
+Pola yang muncul bukan “mahasiswa butuh templat yang lebih cantik”, melainkan “mahasiswa butuh alat untuk menilai kebenaran visual”. Tiga dari empat responden pernah menemukan angka atau data AI yang berbeda dari sumbernya. R03 dan R04 secara khusus meminta contoh visual benar versus keliru. R02 meminta checklist yang mencantumkan halaman atau tabel sumber untuk setiap angka. Kebutuhan ini menjadi dasar desain VKS dan tabel verifikasi.
+
+: **Tabel 1.** Ringkasan kebutuhan empat calon pengguna.
+
+| Kode | Profil | Kesulitan utama | Bantuan yang diminta |
+|---|---|---|---|
+| R01 | Mahasiswa Teknik Tenaga Listrik 2025 | Data harian sulit diubah menjadi grafik; data AI pernah berbeda dari aslinya | Panduan runtut dan langkah verifikasi |
+| R02 | Mahasiswa Teknik Informatika 2025 | Angka mudah dikutip tanpa konteks; AI menukar atau mengarang angka | Checklist sumber, label hasil ukur vs estimasi, batasan |
+| R03 | Mahasiswa Teknik Industri 2025 | Memilih poin utama dan jenis grafik; pernah salah salin satuan/angka | Contoh benar vs keliru dan checklist pencocokan angka |
+| R04 | Mahasiswa Aktuaria 2022 | Layout terlalu padat; masukan dosen dan teman berbeda arah | Contoh visual, checklist, rekomendasi penataan |
+
+### Dari paper ke VKS: kontrak sebelum desain
+
+VKS memetakan delapan elemen paper ke bentuk visual. Masalah dan tujuan menjadi pertanyaan pembuka; definisi *active learning* menjadi catatan singkat; metode menjadi kotak sumber data; cabang 158 studi nilai ujian dan 67 studi tingkat kegagalan menjadi dua jalur diagram. Tiga hasil utama dipetakan ke *icon array* untuk tingkat kegagalan, angka besar untuk rasio risiko, dan angka +0,47 SD dengan label “perkiraan penulis” untuk nilai ujian. Batasan studi ditempatkan sebagai kotak yang mudah terlihat.
+
+Keputusan bentuk tidak netral. Diagram batang dua kolom untuk 33,8% dan 21,8% ditolak karena sumbu yang tidak dimulai dari nol dapat membuat selisih tampak berlipat. *Icon array* 100 orang per kelompok dipilih karena pembaca awam dapat melihat “34 dari 100” dan “22 dari 100” tanpa perlu menafsirkan skala. Untuk nilai ujian, tim menolak menulis “naik 6%” saja karena itu menyajikan perkiraan penulis seolah hasil pengukuran langsung. Tim memilih +0,47 SD sebagai angka utama, lalu menambahkan penjelasan bahwa penulis memperkirakannya setara sekitar 6% nilai ujian.
+
+VKS juga mencegah percampuran dua cabang data. Angka 33,8% dan 21,8% berasal dari 67 studi yang meneliti tingkat kegagalan, sedangkan +0,47 SD berasal dari 158 studi yang meneliti nilai ujian. Keduanya tidak boleh digabung menjadi satu narasi “semua hasil naik 6%”. Pemisahan ini tampak teknis, tetapi dampaknya komunikatif: pembaca tidak kehilangan konteks bahwa paper memiliki dua jenis bukti yang berbeda.
+
+![Gambar 1. Infografik v1.1 yang menjadi acuan kasus: tingkat kegagalan 33,8% pada kelas ceramah dan 21,8% pada kelas active learning, rasio risiko 1,5, serta +0,47 SD dengan label “perkiraan penulis” untuk angka sekitar 6%. Sumber: Tim 09–10 (2026).](https://raw.githubusercontent.com/azral1962/kipp-triune-academic-commons/main/visuals/05-visualization-presentation/infografik-freeman-v1.1.png){width="72%" fig-align="center"}
+
+### Angka yang harus dikawal
+
+Ada dua belas angka yang masuk ke tabel verifikasi. Sebagian besar mudah dibaca, tetapi beberapa memiliki jebakan. Freeman dkk. (2014) menganalisis 225 studi. Dari jumlah itu, 158 studi meneliti nilai ujian atau *concept inventory*, sedangkan 67 studi meneliti tingkat kegagalan. Tingkat gagal pada kelas ceramah adalah 33,8%, sedangkan pada kelas *active learning* 21,8%. Selisihnya 12 poin persen, bukan 12 persen dari 21,8%.
+
+Rasio risiko 1,5 kali lebih mungkin gagal diturunkan dari *odds ratio* 1,95. Angka “55% lebih tinggi” adalah cara lain membaca kontras yang sama: (33,8 − 21,8) ÷ 21,8 ≈ 1,55. Karena itu, 1,5 kali dan 55% bukan dua temuan independen, melainkan dua representasi dari satu perbandingan. Menampilkan keduanya tanpa penjelasan dapat membuat pembaca mengira ada dua efek yang berbeda.
+
+Untuk nilai ujian, paper melaporkan rata-rata +0,47 SD dari 158 studi. Angka “sekitar 6%” adalah perkiraan penulis, bukan hasil pengukuran langsung. Label “perkiraan penulis” karena itu wajib muncul di dekat angka 6%, bukan di catatan kaki yang terpisah. U02 sempat mengira +0,47 SD dan “sekitar 6%” bermakna sama sebelum membaca label; setelah membaca label, ia menjawab benar. Ini bukti kecil bahwa label tidak sekadar formalitas, tetapi mengubah cara pembaca menilai klaim.
+
+: **Tabel 2.** Dua belas angka yang diverifikasi ke paper Freeman dkk. (2014).
+
+| No | Angka di infografik | Lokasi di paper | Catatan | Dicek manusia |
+|---:|---|---|---|---|
+| 1 | 225 studi | Abstract | Total studi meta-analisis | ✔ |
+| 2 | 158 studi nilai ujian | Abstract; Materials and Methods | Cabang nilai ujian | ✔ |
+| 3 | 67 studi tingkat kegagalan | Abstract; Materials and Methods | Cabang tingkat kegagalan | ✔ |
+| 4 | 33,8% gagal (ceramah) | Results; Fig. 1B | Ikon dibulatkan menjadi 34 dari 100 | ✔ |
+| 5 | 21,8% gagal (active learning) | Results; Fig. 1B | Ikon dibulatkan menjadi 22 dari 100 | ✔ |
+| 6 | 1,5× lebih mungkin gagal | Abstract; Results | Rasio risiko dari odds ratio 1,95 | ✔ |
+| 7 | Odds ratio 1,95 | Results | Bahan turunan rasio risiko | ✔ |
+| 8 | Kenaikan tingkat gagal 55% | Results | Konsisten: 33,8 ÷ 21,8 ≈ 1,55 | ✔ |
+| 9 | +0,47 SD | Results; Discussion | Rata-rata terbobot *standardized mean difference* | ✔ |
+| 10 | Sekitar 6% nilai ujian | Abstract; Discussion | Perkiraan penulis, bukan hasil ukur langsung | ✔ |
+| 11 | 29.300 mahasiswa pada 67 perlakuan ceramah | Discussion | Hanya untuk analisis kegagalan; bukan total gabungan kedua kelompok | ✔ |
+| 12 | Tidak berbeda signifikan antarbidang | Results; Fig. 2 | Uji heterogenitas | ✔ |
+
+Satu baris pada tabel sengaja tidak dijadikan pesan utama. Jumlah mahasiswa pada analisis kegagalan mudah disalahartikan sebagai total seluruh studi jika ditampilkan sebagai angka besar. Karena itu, angka itu hanya muncul di tabel verifikasi dengan keterangan sumber, bukan di narasi pembuka atau slide utama.
+
+### Audit dua arah: ketika koreksi manusia juga keliru
+
+Jejak perbaikan menunjukkan lima koreksi. Yang paling penting bukan koreksi pertama, melainkan koreksi kelima. Pada v0.1, kalimat “Efek terlihat di semua disiplin STEM yang diteliti” melebih-lebihkan isi paper. Paper justru melaporkan bahwa besar efek tidak berbeda signifikan antarbidang STEM. Kalimat itu diperbaiki menjadi “Besar efek tidak berbeda signifikan antarbidang STEM”.
+
+Namun, saat tata letak diubah menjadi v1.0, kalimat yang salah muncul kembali dalam bentuk lain: “Besarnya efek berbeda secara signifikan antarbidang STEM”. Kesalahan ini tidak tertangkap oleh lima pertanyaan uji pembaca karena pertanyaan itu tidak menyentuh bagian Dasar Data. Kesalahan baru ditemukan ketika Azka memeriksa ulang kalimat v1.0 dengan bantuan AI pada 7 Desember 2026, lalu mencocokkannya manual ke *Results*. Kalimat dikoreksi dan diunggah sebagai v1.1.
+
+Temuan ini mengubah cara kita memahami *human-in-the-loop*. Kehadiran manusia tidak otomatis menjamin akurasi. Manusia dapat melakukan *layout-induced regression*: saat teks dipindahkan, dipadatkan, atau ditulis ulang untuk ruang yang berbeda, klaim yang sudah benar dapat berubah lagi. Karena itu, audit harus dilakukan setiap kali representasi berubah, bukan hanya pada draf pertama. AI dalam peristiwa ini berperan ganda: ia membantu menghasilkan draf yang mengandung kesalahan, tetapi juga membantu menemukan kesalahan pada tahap pemeriksaan. Nilai AI karena itu bergantung pada siapa yang memeriksa, dengan pertanyaan apa, dan terhadap sumber apa.
+
+: **Tabel 3.** Lima jejak koreksi dalam pengembangan infografik.
+
+| No | Versi | Masalah | Cara ditemukan | Perbaikan |
+|---:|---|---|---|---|
+| 1 | v0.1 | “Efek terlihat di semua disiplin STEM” melebih-lebihkan paper | Pencocokan kalimat dengan Results | Menjadi “tidak berbeda signifikan antarbidang” |
+| 2 | v0.1 | Keterangan letak persentase ambigu | Pembacaan ulang hasil render | “di bawah ikon” |
+| 3 | v0.2 | Lokasi rujukan dan tata letak perlu dirapikan | Verifikasi manual 12 angka | v1.0; rujukan angka #11 ke Discussion |
+| 4 | v1.0 | U02 mengira +0,47 SD sama dengan 6% | Uji pembaca | Label dipertahankan; saran dicatat untuk P-V01 |
+| 5 | v1.0 | “Berbeda secara signifikan antarbidang” bertentangan dengan Results | Pengecekan ulang kalimat oleh Azka dengan bantuan AI | v1.1; “tidak berbeda signifikan” |
+
+### Uji pembaca: lulus, tetapi belum menyeluruh
+
+U01 dan U02, dua mahasiswa STEI-K angkatan 2025 di luar Tim 09–10, menjawab benar kelima pertanyaan. Keduanya menangkap pesan utama, menyebut 33,8% versus 21,8% dengan selisih 12 poin persen, membedakan “sekitar 6%” dari +0,47 SD, dan menyebut batasan studi: bukan uji acak dan dosen berpartisipasi secara sukarela. Hasil 5 dari 5 untuk kedua penguji memenuhi target uji pembaca.
+
+Namun, hasil ini tidak boleh dibaca sebagai bukti bahwa seluruh infografik akurat. Pertama, penguji berasal dari prodi dan angkatan yang sama, sehingga belum mewakili pembaca dari bidang lain. Kedua, pertanyaan uji tidak mencakup kalimat Dasar Data, sehingga kesalahan nomor 5 tidak tertangkap. Ketiga, ada ketidakjelasan versi: gambar yang dilampirkan dalam catatan uji berlabel v0.2, sedangkan jawaban penguji menyebut “selisih 12 poin persen” yang baru muncul di v1.0. Keempat, jumlah penguji hanya dua. Uji ini membuktikan pemahaman terhadap butir yang diuji, bukan akurasi menyeluruh atas semua kalimat.
+
+Keterbatasan ini penting secara metodologis. Uji pembaca yang baik tidak hanya bertanya “apakah pesannya sampai”, tetapi juga “apakah klaim yang tidak ditanyakan ikut benar”. Dalam kasus ini, pertanyaan yang terlalu fokus pada angka besar justru melewatkan kesalahan pada kalimat pendukung.
+
+### Presentasi: rancangan yang belum diuji waktu
+
+Rancangan presentasi kasus terdiri atas tujuh slide dengan alur TAIDA dan durasi lima menit. Target diisi pengguna dan kemampuan yang dituju; Attention dibuka dengan kalimat draf AI yang melebih-lebihkan; Interest memuat 33,8% versus 21,8%, rasio risiko 1,5, dan +0,47 SD; Desire menampilkan batasan studi; Action berisi empat langkah sebelum membagikan visual dan ajakan memberi umpan balik. Angka di slide mengikuti tabel verifikasi yang sama dengan infografik.
+
+Namun, presentasi ini belum dilatih dengan pengukur waktu dan belum direview tuntas. Drafnya berada di PR #62 yang masih terbuka, sehingga makalah ini memperlakukannya sebagai artefak rancangan, bukan hasil yang sudah diuji. Klaim yang boleh dibuat adalah “alur dan angka dirancang konsisten dengan tabel verifikasi”, bukan “presentasi sudah terbukti efektif dalam lima menit”.
+
+### Peran II, CI, dan AI dalam praktik
+
+: **Tabel 4.** Pembagian peran II, CI, dan AI berdasarkan bukti kasus.
+
+| Lapis | Bukti dalam kasus | Pelajaran |
+|---|---|---|
+| **II** | Obert memverifikasi 12 angka dan membuat v1.0; Azka mengoreksi kalimat v1.1; Sarah menjalankan uji U01/U02; Natasha, Sarah, dan Kafka menggarap K-V01, S-V01, dan P-V01 | Keputusan akhir dan tanggung jawab akademik tetap pada manusia |
+| **CI** | Empat wawancara R01–R04; tabel verifikasi bersama; review Jevon (Tim 10); uji pembaca di luar tim; review Obert atas C-C01 Tim 08 | CI memperluas pemeriksaan, tetapi hanya jika reviewer independen dan temuan ditindaklanjuti |
+| **AI** | Claude membantu membaca paper, menyusun draf SVG, draf teks, dan pengecekan kalimat; semua angka diperiksa manusia | AI mempercepat variasi dan menemukan pola, tetapi juga dapat menghasilkan klaim yang terdengar benar |
+
+Tabel ini menunjukkan bahwa II, CI, dan AI tidak bekerja sebagai tiga tim yang terpisah. AI menghasilkan bahan; II menilai; CI menguji. Kegagalan terjadi ketika salah satu lapis dianggap selesai. Pada koreksi pertama, AI menghasilkan klaim yang terlalu umum dan II menangkapnya. Pada koreksi kelima, II sempat memasukkan kembali klaim yang salah saat tata letak berubah, dan AI membantu menemukannya. Jadi, nilai AI tidak tetap: ia bergantung pada posisi dan kualitas pemeriksaan.
+
+### TAIDA dalam paket visual
+
+: **Tabel 5.** Alur TAIDA dalam rancangan presentasi tujuh slide.
+
+| Tahap | Slide | Waktu rencana | Isi |
+|---|---|---:|---|
+| **Target** | 1 | 0:00–0:30 | Pengguna dan kemampuan yang dituju |
+| **Attention** | 2 | 0:30–1:00 | Kalimat draf AI yang melebih-lebihkan paper |
+| **Interest** | 3–4 | 1:00–3:00 | 33,8% vs 21,8%, rasio risiko 1,5, +0,47 SD |
+| **Desire** | 5 | 3:00–3:40 | Batasan studi dan manfaat visual yang dapat diaudit |
+| **Action** | 6–7 | 3:40–5:00 | Empat langkah sebelum membagikan visual dan ajakan umpan balik |
+
+Alur ini memperlihatkan bahwa TAIDA bukan sekadar urutan persuasi. Target menetapkan standar bukti; Attention memakai kesalahan nyata, bukan ketakutan yang dibuat-buat; Interest menjelaskan perbedaan jenis angka; Desire menawarkan kepercayaan diri yang lahir dari ketertelusuran; Action memberi prosedur yang dapat diulang. Dalam konteks akademik, daya tarik presentasi yang etis justru berasal dari kejelasan tentang apa yang tidak diketahui dan apa yang belum diuji.
+
+## Diskusi
+
+Temuan pertama menjawab kebutuhan pengguna. Mahasiswa yang membuat visual dari paper tidak hanya menghadapi masalah tata letak, tetapi juga masalah epistemik: mereka harus memilih angka yang penting, memahami jenis klaim, dan menjaga konteks. Karena itu, intervensi yang hanya berupa templat visual tidak cukup. Yang dibutuhkan adalah alat berpikir yang membuat sumber, status klaim, dan batasan terlihat. VKS dan tabel verifikasi adalah contoh alat tersebut.
+
+Temuan kedua menunjukkan pola kesalahan AI yang khas: **kesalahan kompresi**. AI tidak selalu mengarang angka dari nol; ia sering menghilangkan kualifikasi, mengubah perkiraan menjadi tampak seperti hasil ukur, atau menyamakan dua representasi dari satu efek. Kalimat “semua disiplin” adalah contoh hilangnya kualifikasi. Kalimat “berbeda secara signifikan” pada v1.0 adalah contoh kualifikasi yang berubah arah. Kesalahan seperti ini sulit ditangkap jika pemeriksaan hanya membandingkan angka, karena angkanya sendiri benar.
+
+Temuan ketiga menunjukkan bahwa CI perlu dirancang sebagai sistem audit, bukan sekadar forum persetujuan. Review Jevon menemukan status yang tidak konsisten dan rujukan versi yang masih menyebut v0.2. Uji U01/U02 menemukan bahwa label “perkiraan penulis” bekerja, tetapi juga menunjukkan bahwa pertanyaan uji tidak mencakup semua klaim. Review dan uji berguna, tetapi cakupannya harus terus diperluas. Semakin penting sebuah klaim, semakin besar kebutuhan untuk mengujinya secara langsung.
+
+Temuan keempat berkaitan dengan TAIDA. Dalam komunikasi akademik, Attention sering dipahami sebagai pembukaan yang dramatis. Kasus ini menunjukkan alternatif yang lebih etis: Attention dibangun dari kesalahan yang benar-benar terjadi dan dapat diverifikasi. Interest tidak dibangun dengan melebih-lebihkan manfaat, tetapi dengan menjelaskan perbedaan antara hasil ukur, hasil turunan, dan perkiraan. Desire tidak dijanjikan sebagai “presentasi yang sempurna”, tetapi sebagai “presentasi yang siap ditanya”. Action tidak berhenti pada ajakan abstrak, tetapi berupa checklist yang dapat dijalankan.
+
+Ada beberapa keterbatasan. Pertama, kasus ini hanya memakai satu paper, sehingga belum menunjukkan apakah alur yang sama berhasil untuk paper dengan data yang lebih rumit. Kedua, uji pembaca hanya melibatkan dua orang dari prodi dan angkatan yang sama. Ketiga, presentasi tujuh slide belum dilatih dengan waktu aktual dan belum digabung ke main. Keempat, audit dua arah oleh orang yang sepenuhnya independen belum dilakukan. Kelima, status metadata di register masih draft ketika makalah ini disusun, meskipun PR #9 sudah digabung; ini pekerjaan administratif yang perlu diselesaikan agar status sesuai Quality Gate.
+
+Keterbatasan lain adalah ketergantungan pada satu versi gambar. Catatan uji menyebut v0.2, sedangkan jawaban penguji memakai istilah yang muncul di v1.0. Meskipun angka dan batasan yang ditanyakan sama, ketidakjelasan versi ini menunjukkan pentingnya pencatatan versi artefak yang diuji. Untuk penelitian berikutnya, setiap catatan uji sebaiknya menyertakan hash atau tautan versi gambar yang persis dibaca penguji.
+
+## Kesimpulan
+
+Infografik yang akurat bukan infografik yang paling sederhana atau paling dramatis, melainkan infografik yang mempertahankan hubungan antara angka, klaim, dan sumbernya. Kasus C-V01 menunjukkan bahwa bantuan AI dapat mempercepat produksi visual, tetapi juga memperbesar risiko kesalahan kompresi. Verifikasi manusia menangkap sebagian kesalahan, tetapi koreksi manusia juga dapat mengalami kekeliruan. Karena itu, akurasi visual memerlukan audit dua arah dan pengujian yang dirancang untuk mencakup klaim, bukan hanya angka besar.
+
+Berdasarkan kasus ini, lima langkah verifikasi yang dapat dipakai sebelum membagikan visual dari paper adalah:
+
+1. **Catat angka dan lokasinya.** Setiap angka harus punya bagian, tabel, atau gambar sumber di paper.
+2. **Klasifikasikan klaim.** Bedakan hasil ukur, hasil turunan (misalnya rasio risiko dari odds ratio), dan perkiraan penulis.
+3. **Pilih bentuk yang tidak memotong skala.** Gunakan sumbu nol, *icon array*, atau bentuk lain yang tidak membuat perbedaan tampak lebih besar daripada datanya.
+4. **Periksa ulang setiap kalimat setelah tata letak berubah.** Jangan hanya memeriksa angka; kualifikasi dan arah klaim juga harus dicocokkan dengan sumber.
+5. **Uji dengan pembaca di luar tim.** Pertanyaan harus mencakup pesan utama, urutan proses, angka, jenis klaim, dan batasan.
+
+Dengan lima langkah ini, AI dapat tetap dipakai sebagai alat bantu yang produktif, II tetap memegang tanggung jawab penilaian, dan CI menyediakan pemeriksaan yang tidak dilakukan oleh pembuat artefak. Hasil akhirnya bukan sekadar visual yang menarik, tetapi komunikasi akademik yang dapat dipertanggungjawabkan.
+
+## Catatan kontribusi dan integritas AI {.unnumbered}
+
+Tim 09 terdiri atas Azka Atha'Us Salam (L/C), Obert Chandra (C), Natasha Aurellia (K), Sarah Christine R. Tambunan (S), dan Muhammad Kafka Ghaisan Yusuf (P). Tim 10 terdiri atas Olsen Danilson Sitohang (L/C), Lana Dzakira Cahyadi (C), Fayza Kamilia (S), Jevon Cleverivello Aritonang (K), dan Muhammad Aquilla Arizqy (P). Obert menyusun sintesis ini untuk portfolio UAS; artefak yang dianalisis tetap merupakan hasil kerja tim dan mitra.
+
+AI generatif (Claude) dipakai untuk membantu membaca paper, menyusun draf SVG infografik, menyusun draf teks, dan memeriksa kalimat. Setiap angka dicocokkan manual ke paper; kesalahan yang ditemukan dicatat pada Tabel 3. AI tidak dipakai untuk membuat angka baru, menggantikan hasil uji, atau menutupi bagian yang gagal. Data wawancara dan uji pengguna ditulis dengan kode anonim; tidak ada data pribadi yang dipublikasikan.
+
+## Referensi {.unnumbered}
+
+Freeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. *Proceedings of the National Academy of Sciences, 111*(23), 8410–8415. https://doi.org/10.1073/pnas.1319030111
+
+Tim 09–10. (2026). *C-V01: Paper menjadi infografik dan presentasi akurat* [Case study]. Triune Academic Commons. https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd
+
+Tim 09–10. (2026). *Catatan uji T4-CaseCV01-U01* [User test note]. Triune Academic Commons. https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/catatan-uji-T4-CaseCV01-U01.md
+
+Tim 09–10. (2026). *Catatan uji T4-CaseCV01-U02* [User test note]. Triune Academic Commons. https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/catatan-uji-T4-CaseCV01-U02.md
+
+Tim 09. (2026). *Infografik Freeman v1.1* [Image]. Triune Academic Commons. https://github.com/azral1962/kipp-triune-academic-commons/blob/main/visuals/05-visualization-presentation/infografik-freeman-v1.1.png
+
+Tim 10. (2026). *Presentation, changing fonts visibility, minor edit* (Pull Request #62). GitHub. https://github.com/azral1962/kipp-triune-academic-commons/pull/62

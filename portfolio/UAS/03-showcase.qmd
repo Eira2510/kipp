@@ -1,10 +1,44 @@
 ---
 title: "Showcase dan Hasil"
+status: "Dalam proses"
 ---
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak:** [C-V01 — Paper menjadi infografik dan presentasi akurat](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd) · [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) · [Infografik v1.1](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/visuals/05-visualization-presentation/infografik-freeman-v1.1.png) · [PR #62 — draf presentasi](https://github.com/azral1962/kipp-triune-academic-commons/pull/62)
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Materi showcase:** [Makalah](paper.qmd) · [Slide](slides.qmd)
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+## Kebutuhan pengguna
+
+Mahasiswa S1 perlu mengubah paper menjadi poster, infografik, atau slide. Dari empat wawancara (R01–R04), masalah yang berulang bukan hanya tata letak: angka mudah dikutip tanpa konteks, hasil ukur sulit dibedakan dari perkiraan penulis, dan batasan studi hilang saat teks diringkas. Tiga dari empat responden pernah menerima angka atau data AI yang berbeda dari sumbernya.
+
+## Artefak yang diperagakan
+
+Kasus C-V01 memakai Freeman dkk. (2014) tentang *active learning*. Tim 09 menyusun VKS, diagram proses, dan infografik; Tim 10 merancang presentasi tujuh slide dengan alur TAIDA. Setiap angka di infografik harus muncul di tabel verifikasi yang mencantumkan lokasi sumber dan kolom “dicek manusia”.
+
+Hasil verifikasi: 12 dari 12 angka punya lokasi sumber dan sudah dicocokkan manusia. Uji pembaca U01 dan U02 (di luar Tim 09–10) menghasilkan 5/5 untuk keduanya. Keduanya menyebut 33,8% vs 21,8%, selisih 12 poin persen, membedakan “sekitar 6%” dari +0,47 SD, dan menyebut batasan studi.
+
+## Perubahan dan dampak
+
+Jejak perbaikan mencatat lima koreksi. Yang paling penting adalah koreksi kelima: kalimat “berbeda secara signifikan antarbidang” muncul kembali di v1.0 setelah tata letak diubah, padahal paper menyatakan “tidak berbeda signifikan”. Kesalahan itu tidak tertangkap lima pertanyaan uji pembaca karena pertanyaannya tidak menyentuh kalimat tersebut. Azka menemukannya lewat pengecekan ulang kalimat dengan bantuan AI, lalu mencocokkannya manual ke *Results*; v1.1 memuat koreksi.
+
+Dampaknya, tim tidak lagi memperlakukan verifikasi sebagai cap akhir. Setiap perubahan tata letak diikuti pemeriksaan ulang kalimat, bukan hanya angka. Tabel verifikasi juga dapat dipakai ulang oleh tim lain sebagai templat.
+
+## TAIDA dan peran II, CI, AI
+
+- **Target:** paket visual yang dapat dipertanggungjawabkan, bukan sekadar menarik.
+- **Attention:** kalimat draf AI yang terdengar wajar ternyata melebih-lebihkan paper.
+- **Interest:** perbedaan hasil ukur, hasil turunan, dan perkiraan penulis.
+- **Desire:** penyaji lebih percaya diri karena setiap angka punya sumber.
+- **Action:** checklist lima langkah sebelum visual dibagikan.
+
+**II** tampak pada verifikasi 12 angka oleh Obert, pembuatan v1.0, dan koreksi v1.1 oleh Azka. **CI** tampak pada empat wawancara, review Jevon dari Tim 10, uji U01/U02 oleh Sarah, dan review lintas tim Obert atas C-C01 Tim 08. **AI** membantu membaca paper, menyusun draf SVG dan teks, serta memeriksa kalimat; semua angka tetap diperiksa manusia dan tidak ada angka baru yang dibuat AI.
+
+## Pertanyaan dan tindak lanjut
+
+Review Jevon (Tim 10) meminta status evaluasi diselaraskan dan rujukan versi diperbaiki; tim menghapus klaim yang masih menyebut verifikasi sebagai pekerjaan tertunda, mengganti rujukan v0.2 yang sudah usang, dan mengisi bagian review. Pertanyaan yang masih terbuka: apakah alur ini berhasil untuk paper dengan data yang lebih rumit, dan apakah presentasi tujuh slide benar-benar selesai dalam lima menit. Karena itu, presentasi masih diperlakukan sebagai draf (PR #62), bukan hasil yang sudah diuji.
+
+## Keterbatasan
+
+Kasus ini memakai satu paper dan dua penguji dari prodi serta angkatan yang sama. Uji pembaca tidak mencakup semua kalimat, dan catatan uji masih menyebut versi gambar yang perlu dikonfirmasi. Status metadata di register juga masih draft meskipun PR #9 sudah digabung. Semua keterbatasan ini dicatat di makalah dan tidak ditutupi oleh klaim keberhasilan.
