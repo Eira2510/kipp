@@ -99,6 +99,29 @@ Catatan percakapan ini direkonstruksi dari memori langsung sesaat setelah percak
 
 **Total: 20/20 — Sangat Kompeten.** Berhasil mengubah friksi interpersonal di lapangan menjadi percakapan konstruktif berbasis O-F-N-R yang memperkuat hubungan tim.
 
+## Adendum telaah konsep A03 — 17 Desember 2026
+
+Catatan revisi retrospektif, disusun dengan bantuan AI dari catatan percakapan di atas. Tidak menambah atau mengganti transkrip asli. Analisis ini perlu diperiksa oleh mahasiswa sebelum diajukan untuk moderasi.
+
+### Mendengarkan untuk memahami, bukan langsung memperbaiki
+
+Dalam kasus ini ada tiga tingkat mendengarkan. Pada tingkat kata, yang diketahui adalah Doni merasa frustrasi. Pada tingkat makna, penjelasannya menunjukkan bahwa gestur tersebut dimaksudkan sebagai pelampiasan, bukan serangan personal. Pada tingkat person, masih perlu dipahami kebutuhan Doni untuk mengelola tekanan tanpa kehilangan rasa dihargai sebagai anggota tim. Tingkat terakhir ini merupakan interpretasi, bukan fakta yang sudah dikonfirmasi secara lengkap.
+
+Parafrase sebelum memberi tanggapan berfungsi untuk memeriksa apakah pemahaman terhadap maksud Doni sudah tepat. Mengakui frustrasinya tidak berarti menyetujui tindakan membanting botol. Validasi berbeda dari persetujuan; batas perilaku tetap diperlukan ketika tindakan berdampak pada orang lain. Sebaliknya, memberikan solusi terlalu awal bisa membuat lawan bicara merasa masalahnya diambil alih. Pada percakapan yang tercatat, peralihan dari mendengar ke menawarkan solusi terjadi cukup cepat; belum ada pertanyaan eksplisit apakah Doni ingin didengarkan dahulu atau ingin mencari solusi bersama.
+
+### Analisis konteks dan batas bukti
+
+| Prinsip | Bukti pada catatan asli | Keterbatasan |
+|---|---|---|
+| Listening dan validasi | Pertanyaan terbuka setelah observasi; parafrase alasan Doni | Kebutuhan yang lebih mendasar belum dikonfirmasi. |
+| Observation–Feeling–Need–Request | Perilaku yang terlihat dipisahkan dari kekhawatiran dan permintaan perubahan | Dampak pada seluruh anggota tim belum dikonfirmasi oleh mereka. |
+| Boundary dan repair | Usulan alternatif pengelolaan emosi serta permintaan maaf atas teguran | Kesepakatan verbal tidak membuktikan kebiasaan baru sudah stabil. |
+| Relationship state | Catatan menyebut keterbukaan, kesepakatan, serta satu kejadian tindak lanjut | Angka ketegangan merupakan estimasi subjektif, bukan pengukuran independen. |
+
+Relasi yang terdokumentasi adalah rekan tim dalam situasi personal sekaligus memiliki perbedaan peran kapten–pemain. Karena itu, penerimaan permintaan belum tentu sepenuhnya bebas dari pengaruh posisi kapten. Prinsip listening dan repair dapat diterapkan pada persahabatan atau keluarga, tetapi kasus ini tidak dengan sendirinya membuktikan konteks tersebut telah didemonstrasikan.
+
+Alternatif jika menghadapi situasi serupa: tanyakan dahulu apakah lawan bicara ingin didengar atau ingin mendiskusikan solusi; berikan waktu untuk menjawab; baru rumuskan batas dan pilihan bersama bila diperlukan. Ini merupakan rencana perbaikan, bukan tambahan percakapan yang diklaim telah terjadi.
+
 ::: {.assessor-only}
 ### Assessment dosen
 

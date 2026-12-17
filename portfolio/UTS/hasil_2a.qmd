@@ -216,3 +216,17 @@ Penggabungan antara empati persahabatan dan batasan kerja profesional terbukti m
 | **Total** | **100%** | **Belum dihitung** |
 
 **Nilai Akhir UTS:** Dinyatakan **Belum dihitung** sampai seluruh nilai komponen lengkap tersedia.
+
+# E) Adendum telaah bukti — 17 Desember 2026
+
+Draf telaah retrospektif dengan bantuan AI atas transkrip sesi 14 Oktober 2026. Tidak ada giliran percakapan baru atau perubahan terhadap transkrip asli.
+
+Pada U005, dugaan awal mengenai Elsa dikoreksi setelah ia mengungkapkan kekhawatiran membebani tim. Namun, respons pada U006 belum mengatasi keberatan baru secara operasional. Dukungan emosional perlu dibedakan dari jaminan bahwa seluruh anggota tim akan menerima redistribusi. Reaksi Elsa pada AI006 hanya menunjukkan kesediaannya untuk berkomunikasi, bukan bahwa tim telah menyepakati pembagian kerja.
+
+| Aspek perbaikan | Kekurangan bukti asli | Alternatif yang dapat diuji jika replay diizinkan |
+|---|---|---|
+| D4 — Eksekusi | U002–U006 memberi kepastian atas respons anggota lain tanpa konfirmasi kapasitas mereka | Akui kekhawatiran Elsa, tanyakan sisa bagian dan estimasi waktu, kemudian minta tiap anggota menyatakan kapasitas sebelum pembagian diubah. |
+| D5 — Adaptasi | Setelah keberatan pada AI005, pendekatan masih berupa penenangan yang serupa | Bandingkan pilihan: redistribusi sukarela, mengurangi lingkup visualisasi sesuai syarat tugas, atau membagi pekerjaan menjadi bagian kecil dengan pemeriksaan bersama. |
+| D6 — Refleksi | U007 memuat rencana bertanya kepada anggota, tetapi belum menunjukkan hasil negosiasi | Periksa persetujuan setiap PIC, keluaran, tenggat, serta rencana cadangan apabila kapasitas ternyata tidak cukup. |
+
+Alternatif di atas belum dijalankan dan tidak dinyatakan sebagai keberhasilan sesi asli. Asesmen 12 Desember 2026 mencatat 17/24 atau 70,83/100; nilai resmi tidak diubah oleh adendum ini.

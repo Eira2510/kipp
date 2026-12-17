@@ -230,3 +230,19 @@ Penghormatan pada otonomi diri dan transparansi teknis kepada rekan (seperti Dim
 | **Total** | **100%** | **Belum dihitung** |
 
 **Nilai Akhir UTS:** Dinyatakan **Belum dihitung** sampai nilai makalah dan kelima sesi simulasi lengkap tersedia.
+
+# E) Adendum telaah bukti — 17 Desember 2026
+
+Draf telaah retrospektif dengan bantuan AI atas transkrip sesi 14 Oktober 2026. Bagian C tetap merupakan transkrip asli. Adendum ini bukan sesi baru atau pengganti skor resmi.
+
+| Dimensi yang ditelaah | Bukti asli | Analisis dan keterbatasan |
+|---|---|---|
+| D1 — Tujuan dan konteks | U001, U002, U006 | Tujuan disiplin berhadapan dengan kebutuhan istirahat dan penggunaan HP untuk belajar. Jeda lima menit merupakan kompromi, tetapi belum ditentukan tindakan apabila kelelahan tetap tinggi setelah jeda. |
+| D4 — Eksekusi | U003 dan U006 | U003 memperagakan perubahan ujaran diri dari pelarian ke respons yang lebih suportif. U006 menambahkan batas waktu dan langkah berikutnya. U006 masih berbentuk rencana, bukan bukti tindakan belajar nyata. |
+| D6 — Refleksi | U005 dan U007 | Pertanyaan Dimas memperlihatkan bahwa alasan rasional saja belum cukup; strategi perlu memiliki kriteria keberhasilan dan kegagalan. Interval buntu adalah salah satu indikator, tetapi dapat dipengaruhi tingkat kesulitan tugas. |
+
+### Alternatif dan cara memeriksa efektivitas
+
+Apabila strategi diterapkan, indikator yang dapat digunakan ialah waktu kembali belajar setelah jeda, apakah satu pertanyaan konkret telah dirumuskan, serta apakah pengerjaan dapat dilanjutkan. Bandingkan beberapa kejadian dengan konteks tugas yang serupa, bukan hanya satu pengalaman. Jika kelelahan menetap, alternatifnya adalah beristirahat lebih lama secara terencana atau memecah tugas; jika HP memang dibutuhkan, batasi penggunaannya pada pertanyaan yang telah dirumuskan. Tidak ada data pelaksanaan baru yang diklaim di sini.
+
+Koreksi atas batas kesimpulan: respons positif fasilitator merupakan hasil simulasi, bukan ukuran perubahan stres, kepercayaan nyata, atau produktivitas. Usulan skor pada laporan asli bukan nilai resmi; asesmen 12 Desember 2026 mencatat 21/24 atau 87,50/100. Penilaian ulang menjadi kewenangan dosen.
